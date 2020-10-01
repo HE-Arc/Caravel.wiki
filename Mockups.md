@@ -1,8 +1,10 @@
-
-
 ## Weekly View
 
 ![image](https://user-images.githubusercontent.com/6802086/94850857-db097d80-0427-11eb-9d90-9f624b5b59bf.png)
 
-## Task view
+## Task
+### Task view
 ![task](https://user-images.githubusercontent.com/6802086/94855376-b5cc3d80-042e-11eb-90a6-c7eb8e2afa68.png)
+
+### Task form
+![image](https://user-images.githubusercontent.com/6802086/94857386-b4e8db00-0431-11eb-9ca7-9994792cbe9c.png)
