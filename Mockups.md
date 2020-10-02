@@ -8,3 +8,6 @@
 
 ### Task form
 ![image](https://user-images.githubusercontent.com/6802086/94857386-b4e8db00-0431-11eb-9ca7-9994792cbe9c.png)
+
+## Upcoming view
+![image](https://user-images.githubusercontent.com/6802086/94927386-7818f480-04c2-11eb-8491-0efa16c828e0.png)
