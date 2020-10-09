@@ -1,4 +1,4 @@
-**Caravel, l'app pour les élèves qui rament**\
+**Caravel, l'app pour les élèves qui rament**
 
 Idée : Helper pour les élèves de la HE-arc
 * Enregistrement des TE, projets, séries d'exercice
