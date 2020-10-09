@@ -16,3 +16,8 @@ Liste des priorités :
 6. Vue Upcoming
 7. Gestion des notifications 
 
+
+# Base de données
+![image](https://user-images.githubusercontent.com/6802086/95628289-03bff180-0a7e-11eb-918d-09d1f9265eba.png)
+
+
