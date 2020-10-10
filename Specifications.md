@@ -1,6 +1,6 @@
 # Caravel, l'app pour les élèves qui rament
 
-Idée : Helper pour les élèves de la HE-arc
+Helper pour les élèves de la HE-arc
 * Enregistrement des TE, projets, séries d'exercice
 * Breakdown de la charge de travail par classe en vue semaine par semaine, avec dates de rendu
 * Consultable par classe, possible de s'abonner à une classe, co-optage pour l'ajout des users à la classe
