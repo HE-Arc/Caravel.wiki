@@ -18,7 +18,7 @@ Liste des priorités :
 
 
 ## Base de données
-![image](https://user-images.githubusercontent.com/6802086/95652986-6a342680-0af5-11eb-93dc-ee7c8f309a4c.png)
+![image](https://user-images.githubusercontent.com/6802086/95655700-71fdc600-0b09-11eb-8261-a29a0f65a0a5.png)
 
 [autoincrement on two primary key](https://stackoverflow.com/questions/29431920/auto-increment-on-composite-primary-key)
 
