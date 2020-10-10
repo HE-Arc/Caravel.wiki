@@ -1,4 +1,4 @@
-**Caravel, l'app pour les élèves qui rament**
+#Caravel, l'app pour les élèves qui rament
 
 Idée : Helper pour les élèves de la HE-arc
 * Enregistrement des TE, projets, séries d'exercice
@@ -17,7 +17,7 @@ Liste des priorités :
 7. Gestion des notifications 
 
 
-# Base de données
+## Base de données
 ![image](https://user-images.githubusercontent.com/6802086/95628289-03bff180-0a7e-11eb-918d-09d1f9265eba.png)
 
 
