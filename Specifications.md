@@ -25,5 +25,6 @@ Légende
 * Les relations bleues correspondent aux lookup table pour les relations NxN
 
 [autoincrement on two primary key](https://stackoverflow.com/questions/29431920/auto-increment-on-composite-primary-key)
+[Two primary key with Laravel](https://stackoverflow.com/questions/36332005/laravel-model-with-two-primary-keys-update)
 
 
