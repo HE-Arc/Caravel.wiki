@@ -14,7 +14,7 @@
 ![image](https://user-images.githubusercontent.com/6802086/94927386-7818f480-04c2-11eb-8491-0efa16c828e0.png)
 
 #Join a class\
-![image](https://user-images.githubusercontent.com/6802086/95652196-b1b7b400-0aef-11eb-90b8-7cbcc5db0af7.png)
+![image](https://user-images.githubusercontent.com/6802086/95653151-a3b96180-0af6-11eb-81d1-74cf6ba781a2.png)
 
 ![image](https://user-images.githubusercontent.com/6802086/95652781-ed547d00-0af3-11eb-9279-d9e5442f255b.png)
 
