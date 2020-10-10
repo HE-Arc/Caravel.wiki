@@ -27,4 +27,5 @@ Légende
 [autoincrement on two primary key](https://stackoverflow.com/questions/29431920/auto-increment-on-composite-primary-key) \
 [Two primary key with Laravel](https://stackoverflow.com/questions/36332005/laravel-model-with-two-primary-keys-update)
 
-
+## Schéma des routes 
+![image](https://user-images.githubusercontent.com/6802086/95662647-bb193e80-0b38-11eb-8d88-8b89cd174612.png)
