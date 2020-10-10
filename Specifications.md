@@ -19,6 +19,10 @@ Liste des priorités :
 
 ## Base de données
 ![image](https://user-images.githubusercontent.com/6802086/95655700-71fdc600-0b09-11eb-8261-a29a0f65a0a5.png)
+_Schéma relationnel Caravel_
+Légende
+* Les relations orangées correspondent à des modèles Caravel
+* Les relations bleues correspondent aux lookup table pour les relations NxN
 
 [autoincrement on two primary key](https://stackoverflow.com/questions/29431920/auto-increment-on-composite-primary-key)
 
