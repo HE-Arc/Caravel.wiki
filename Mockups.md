@@ -12,3 +12,8 @@
 
 ## Upcoming view
 ![image](https://user-images.githubusercontent.com/6802086/94927386-7818f480-04c2-11eb-8491-0efa16c828e0.png)
+
+#Join a class\
+![image](https://user-images.githubusercontent.com/6802086/95652196-b1b7b400-0aef-11eb-90b8-7cbcc5db0af7.png)
+
+![image](https://user-images.githubusercontent.com/6802086/95652211-cac06500-0aef-11eb-8d6b-8cd64de4f08d.png)
