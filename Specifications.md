@@ -20,6 +20,6 @@ Liste des priorités :
 ## Base de données
 ![image](https://user-images.githubusercontent.com/6802086/95652986-6a342680-0af5-11eb-93dc-ee7c8f309a4c.png)
 
-[insert trigger on two primary key](https://stackoverflow.com/questions/29431920/auto-increment-on-composite-primary-key)
+[autoincrement on two primary key](https://stackoverflow.com/questions/29431920/auto-increment-on-composite-primary-key)
 
 
