@@ -19,9 +19,12 @@ But in gitHub, there is no way to easily create and link a branch from an issue.
 CIB is a module to add to a repository, via app or via an action (.yml). We took the second option, as we like to have our actions as close to the code as possible.\
 For the action installation, CIB needs two .yml (action files) :
 * The action file, under .github/workflow. It can be named however we want, because it is the description of the action to do (with its trigger)
+\
 [[image/workflow folder.PNG]]
 * The configuration file, _if_ we want to customize our CIB (we do). It muast always be at .github/issue-branch.yml for the bot to recognize it
+\
 [[image/github folder.PNG]]
+
 
 #### Action file
 The action file describes the github action and the triggers for it.
@@ -53,23 +56,31 @@ We decided yet again to use github action instead of external solutions (jenkins
 
 ### SQLite - a simple version
 Github Action offers a simple solution to unit testing for laravel. It uses mySQL to setup a light database and launch all unit tests.
+\
 [[image/ci sqlite use.PNG]]
 However, the team is not sure that SQLite would fit all our requirement as the project grow. We would also like to test on the same DB that we use for developpement & deployement.
 
 ### MySQL - a more complete solution
 From the base of the SQLite action file, we added the use of MYSQL.\
 Github offers "services". They are dockers (with images from dockerhub in our case) started parallel to our main runner, and automatically open for communication.
+\
 [[image/ci mysql service.PNG]]
-The runner create a service with the dockerhub MYSQL image. We then create the DB, and wait for it to respond to pings.\
+\
+The runner create a service with the dockerhub MYSQL image. We then create the DB, and wait for it to respond to pings.
+\
 [[image/ci mysql use.PNG]]
+\
 The runner then access to the DB using the password stocked on our github repository as secret. The secret from the github repository is encrypted, and will be known only from the runner. The github secret matches the .env.example file used to create the mysql DB. It is evident that this password is only used for testing - not for developpement nor deployement.
 
 ### Tests of the test
 Both actions are kept : 
 * The "laravel" simple action using SQLite, because as it is proposed by github, it is more reliable
-* The "Caravel CI" cimplete action using MYSQL, because it is our work (less reliable) but more fit for our project
-To test them in a very simple setting, we pushed a double passinig unit test on the develop branch. Then, we pushed one of them failing (assertTrue(False)) to see if the actions responded correctly.
+* The "Caravel CI" complete action using MYSQL, because it is our work (less reliable) but more fit for our project
+
+To test them in a very simple setting, we pushed a double passing unit test on the develop branch. Then, we pushed one of them failing to see if the actions responded correctly.
+<
 [[image/ci test both.PNG]]
+\
 So far, the tests are working and triggered each time a branch is pushed. The devs will make sur not to merge a failing branch on develop or master (and will be punished accordingly if they make so).
 
 
