@@ -78,6 +78,7 @@ The runner create a service with the dockerhub MYSQL image. We then create the D
 [[image/ci mysql use.PNG]]
 \
 The runner then access to the DB using the password stocked on our github repository as secret. The secret from the github repository is encrypted, and will be known only from the runner. The github secret matches the .env.example file used to create the mysql DB. It is evident that this password is only used for testing - not for developpement nor deployement.\
+\
 Credits to ["Test automation for Laravel 7 and MySQL with GitHub Actions "](https://dev.to/robertobutti/test-automation-for-laravel-7-and-mysql-with-github-actions-ijj) for the MYSQL setup exemple.
 
 ### Tests of the test
