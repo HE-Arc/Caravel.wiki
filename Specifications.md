@@ -29,3 +29,8 @@ Légende
 
 ## Schéma des routes 
 ![image](https://user-images.githubusercontent.com/6802086/95662647-bb193e80-0b38-11eb-8d88-8b89cd174612.png)
+
+## Use case
+
+![[image/UseCasev1.PNG]]
+![[UseCaseCaravel.asta]]
