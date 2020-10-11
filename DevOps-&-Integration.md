@@ -42,11 +42,14 @@ Another usefull configuration would have been the naming pattern for the created
 
 ### Usage
 We can now call the CIB bot by commenting /cib under any issue
+\
 [[image/cib issue test.PNG]]
+\
 The bot responds by confirming the creation of the branch.\
 At the commentary, and as we say in the trigger part of the .yml, the action is called on github :
+\
 [[image/cib action.PNG]]
-
+\
 ## Continus Integration (CI)
 Continuous Integration is a part of DevOps consisting in automatizing all sort of tests during the developpement of the app. For Caravel, we decided to go with automatized unit testing.\
 We decided yet again to use github action instead of external solutions (jenkins, travis-CI, circle-CI, etc...) because :
@@ -58,6 +61,7 @@ We decided yet again to use github action instead of external solutions (jenkins
 Github Action offers a simple solution to unit testing for laravel. It uses mySQL to setup a light database and launch all unit tests.
 \
 [[image/ci sqlite use.PNG]]
+\
 However, the team is not sure that SQLite would fit all our requirement as the project grow. We would also like to test on the same DB that we use for developpement & deployement.
 
 ### MySQL - a more complete solution
@@ -78,7 +82,7 @@ Both actions are kept :
 * The "Caravel CI" complete action using MYSQL, because it is our work (less reliable) but more fit for our project
 
 To test them in a very simple setting, we pushed a double passing unit test on the develop branch. Then, we pushed one of them failing to see if the actions responded correctly.
-<
+\
 [[image/ci test both.PNG]]
 \
 So far, the tests are working and triggered each time a branch is pushed. The devs will make sur not to merge a failing branch on develop or master (and will be punished accordingly if they make so).
