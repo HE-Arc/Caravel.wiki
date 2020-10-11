@@ -32,5 +32,5 @@ Légende
 
 ## Use case
 
-![[image/UseCasev1.PNG]]
-![[UseCaseCaravel.asta]]
+[[image/UseCasev1.PNG]]
+[[UseCaseCaravel.asta]]
