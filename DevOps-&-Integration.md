@@ -45,10 +45,13 @@ We can now call the CIB bot by commenting /cib under any issue
 \
 [[image/cib issue test.PNG]]
 \
+\
 The bot responds by confirming the creation of the branch.\
 At the commentary, and as we say in the trigger part of the .yml, the action is called on github :
 \
+\
 [[image/cib action.PNG]]
+
 \
 ## Continus Integration (CI)
 Continuous Integration is a part of DevOps consisting in automatizing all sort of tests during the developpement of the app. For Caravel, we decided to go with automatized unit testing.\
