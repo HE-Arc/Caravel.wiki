@@ -52,7 +52,7 @@ At the commentary, and as we say in the trigger part of the .yml, the action is 
 \
 [[image/cib action.PNG]]
 
-\
+
 ## Continus Integration (CI)
 Continuous Integration is a part of DevOps consisting in automatizing all sort of tests during the developpement of the app. For Caravel, we decided to go with automatized unit testing.\
 We decided yet again to use github action instead of external solutions (jenkins, travis-CI, circle-CI, etc...) because :
