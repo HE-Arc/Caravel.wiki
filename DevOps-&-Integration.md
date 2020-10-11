@@ -14,7 +14,7 @@ Where feature is a branch corresponding to an issue in the git. This workflow is
 Each feature is a branch that directly corresponds to its issue in github, said issue describing a unit of work to be done by the dev team.\
 To use this workflow at its full capacity, the work units should be as atomic and coherent as possible.\
 \
-But in gitHub, there is no way to easily create and link a branch from an issue. Thath's where [Create Issue Branch (CIB)](https://github.com/marketplace/actions/create-issue-branch) comes into place !\
+But in gitHub, there is no way to easily create and link a branch from an issue. Thath's where [Create Issue Branch (CIB)](https://github.com/marketplace/actions/create-issue-branch) comes into place !
 ### Installation
 CIB is a module to add to a repository, via app or via an action (.yml). We took the second option, as we like to have our actions as close to the code as possible.\
 For the action installation, CIB needs two .yml (action files) :
