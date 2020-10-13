@@ -18,7 +18,7 @@ Liste des priorités :
 
 
 ## Base de données
-![image](https://user-images.githubusercontent.com/6802086/95655700-71fdc600-0b09-11eb-8261-a29a0f65a0a5.png)
+![image](https://user-images.githubusercontent.com/6802086/95925471-2291f100-0dba-11eb-87fe-b738b06da3de.png)
 _Schéma relationnel Caravel_
 Légende
 * Les relations orangées correspondent à des modèles Caravel
