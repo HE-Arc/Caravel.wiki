@@ -52,6 +52,16 @@ At the commentary, and as we say in the trigger part of the .yml, the action is 
 \
 [[image/cib action.PNG]]
 
+### Addendum - pull request
+As pull request are more prevalent in the github ecosystem than simple merges from git, we made a little addendum to the CIB action.\
+This addendum allows the action to close issues on corresponding pull requests. \
+The only requirement is that the issue name contains the number of the branch as "issue-n°", or that it is created with the vanilla naming scheme of the CIB. \
+We use the vanilla version, so it is no problem for all branches created from the /cib command.
+
+* The action now listens (has a trigger 'on:') to closed pull requests
+[[image/CIB pullrequest trigger.PNG]]
+* The configuration file indicate to the runner that it must closes corresponding issues on pull requests
+[[image/CIB pullrequest configuration.PNG]]
 
 ## Continus Integration (CI)
 Continuous Integration is a part of DevOps consisting in automatizing all sort of tests during the developpement of the app. For Caravel, we decided to go with automatized unit testing.\
