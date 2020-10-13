@@ -59,8 +59,10 @@ The only requirement is that the issue name contains the number of the branch as
 We use the vanilla version, so it is no problem for all branches created from the /cib command.
 
 * The action now listens (has a trigger 'on:') to closed pull requests
+\
 [[image/CIB pullrequest trigger.PNG]]
 * The configuration file indicate to the runner that it must closes corresponding issues on pull requests
+\
 [[image/CIB pullrequest configuration.PNG]]
 
 ## Continus Integration (CI)
