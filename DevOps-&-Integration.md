@@ -21,7 +21,7 @@ For the action installation, CIB needs two .yml (action files) :
 * The action file, under .github/workflow. It can be named however we want, because it is the description of the action to do (with its trigger)
 \
 [[image/workflow folder.PNG]]
-* The configuration file, _if_ we want to customize our CIB (we do). It muast always be at .github/issue-branch.yml for the bot to recognize it
+* The configuration file, _if_ we want to customize our CIB (we do). It must always be at .github/issue-branch.yml for the bot to recognize it
 \
 [[image/github folder.PNG]]
 
