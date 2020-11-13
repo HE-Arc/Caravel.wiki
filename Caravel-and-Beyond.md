@@ -1,6 +1,6 @@
 ## Features ++
 
-Here there is a quick list of features that we will not implement be can a nice to have for the future work of Caravel : 
+Here there is a quick list of features that we will not implement but can be a nice to have for the future work of Caravel : 
 
 * Add visual reprensation to user knows if this is the first time that he sees a task (to know which task is new)
 * Add private collaborative task
