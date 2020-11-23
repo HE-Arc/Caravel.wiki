@@ -7,3 +7,5 @@ Here there is a quick list of features that we will not implement but can be a n
 * Localization 
 * User levels on a group (admin, editor, etc... how is this relevant ?)
 * Add filters on tasks views (see only private, only selected subjects, etc...)
+* Add notification system (Task updated, task create etc, new user ask to join, etc..)
+   * This system should consider notification internally in the web app and maybe notification by emails too 
