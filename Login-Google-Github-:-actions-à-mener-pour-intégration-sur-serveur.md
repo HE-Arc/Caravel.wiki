@@ -22,6 +22,5 @@ https://github.com/settings/applications/1413527
 
 -----------------------------------------------------------
 3. Ajout du certficat cacert.pem dans C:\Program Files (x86)\EasyPHP-Devserver-17\eds-binaries\php\php7410vc15x86x200322145618\extras\ssl
-
 (pas utile sur le serveur dans notre cas)
 -----------------------------------------------------------
