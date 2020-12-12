@@ -4,7 +4,7 @@ Helper pour les élèves de la HE-arc
 * Enregistrement des TE, projets, séries d'exercice
 * Breakdown de la charge de travail par classe en vue semaine par semaine, avec dates de rendu
 * Consultable par classe, possible de s'abonner à une classe, co-optage pour l'ajout des users à la classe
-* Consultable par les professeurs pour trouver la meilleur date de TE :-)
+* Feature ++ : Consultable par les professeurs pour trouver la meilleur date de TE :-)
 
 Liste des priorités : 
 
@@ -18,7 +18,7 @@ Liste des priorités :
 
 
 ## Base de données
-![image](https://user-images.githubusercontent.com/6802086/95655700-71fdc600-0b09-11eb-8261-a29a0f65a0a5.png)
+![image](https://user-images.githubusercontent.com/6802086/95974905-cd83c880-0e15-11eb-9f26-5957af01da4b.png)
 _Schéma relationnel Caravel_
 Légende
 * Les relations orangées correspondent à des modèles Caravel

@@ -21,7 +21,7 @@ For the action installation, CIB needs two .yml (action files) :
 * The action file, under .github/workflow. It can be named however we want, because it is the description of the action to do (with its trigger)
 \
 [[image/workflow folder.PNG]]
-* The configuration file, _if_ we want to customize our CIB (we do). It muast always be at .github/issue-branch.yml for the bot to recognize it
+* The configuration file, _if_ we want to customize our CIB (we do). It must always be at .github/issue-branch.yml for the bot to recognize it
 \
 [[image/github folder.PNG]]
 
@@ -59,8 +59,10 @@ The only requirement is that the issue name contains the number of the branch as
 We use the vanilla version, so it is no problem for all branches created from the /cib command.
 
 * The action now listens (has a trigger 'on:') to closed pull requests
+\
 [[image/CIB pullrequest trigger.PNG]]
 * The configuration file indicate to the runner that it must closes corresponding issues on pull requests
+\
 [[image/CIB pullrequest configuration.PNG]]
 
 ## Continus Integration (CI)
