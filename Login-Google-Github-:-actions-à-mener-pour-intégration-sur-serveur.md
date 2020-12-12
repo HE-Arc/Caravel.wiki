@@ -1,13 +1,13 @@
 1. Dans le fichier .env :
 
-GOOGLE_CLIENT_ID=817537211033-pi94pucbqlt615fc8h12ab33q291jes5.apps.googleusercontent.com
+GOOGLE_CLIENT_ID=********
 
 GOOGLE_CLIENT_SECRET=********
 
 GOOGLE_REDIRECT=/callback?name=google
 
 
-GITHUB_CLIENT_ID=67fe23a8ca471359b43b
+GITHUB_CLIENT_ID=********
 
 GITHUB_CLIENT_SECRET=*********
 
