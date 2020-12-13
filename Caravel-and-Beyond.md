@@ -2,7 +2,7 @@
 
 Here there is a quick list of features that we will not implement but can be a nice to have for the future work of Caravel : 
 
-1. Add visual reprensation to user knows if this is the first time that he sees a task (to know which task is new or recently edited)
+1. Add visual representation to user knows if this is the first time that he sees a task (to know which task is new or recently edited)
 1. Add private collaborative task, allow users to share a private task with limited users
 1. Localization 
 1. User levels on a group (admin, editor, etc... how is this relevant ?)
