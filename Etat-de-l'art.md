@@ -1,9 +1,9 @@
 ## Google Classroom
 
-Liste des types de devoirs
+Liste des types de devoirs\
 ![image](https://user-images.githubusercontent.com/6802086/108860975-06675180-75ef-11eb-816e-bf46913694e6.png)
 
-Gestion de liste d'élèves 
+Gestion de liste d'élèves\
 ![image](https://user-images.githubusercontent.com/6802086/108861533-9b6a4a80-75ef-11eb-914c-976bde9a6695.png)
 
 Permet de faire des annonces 
