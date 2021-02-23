@@ -1,4 +1,4 @@
-Welcome to the Caravel wiki!
+_Toutes les informations sur cette page concerne le travail de bachelor, pour les informations concernant l'ancien projet (Dev web) voir la sidebar_
 
-All informations in this page is about the TB, for informations about the previous project (Dev Web) see the side bar
-
+Etat de l'art
+Objectifs
