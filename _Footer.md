@@ -1,1 +1,1 @@
-[HE-Arc, Neuchâtel](https://www.he-arc.ch/).
+Caravel is a project made @ [HE-Arc, Neuchâtel](https://www.he-arc.ch/).
