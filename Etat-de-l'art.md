@@ -9,6 +9,7 @@ Pour la seconde catégorie, il existe quelques applications qui permettent à un
 
 * Google Classroom (https://classroom.google.com/)
 * myHomework (https://myhomeworkapp.com/home)
+* My Study Life (https://app.mystudylife.com/)
 
 ## Google Classroom
 
@@ -53,7 +54,13 @@ Features intéressantes :
 * Possibilité de rajouter un reminder
 * Ajout d'une notion "terminé"
 
+## My Study Life 
 
+![image](https://user-images.githubusercontent.com/6802086/108906096-cb7e1180-7620-11eb-9f05-3580c77d39b3.png)
+
+![image](https://user-images.githubusercontent.com/6802086/108906133-d638a680-7620-11eb-8034-b9398d023f81.png)
+
+![image](https://user-images.githubusercontent.com/6802086/108906275-fe280a00-7620-11eb-94ea-af56b245a805.png)
 
 
 
