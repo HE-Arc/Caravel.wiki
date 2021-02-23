@@ -1,3 +1,8 @@
+# Sommaire 
+
+* Google Classroom (https://classroom.google.com/)
+* myHomework (https://myhomeworkapp.com/home)
+
 ## Google Classroom
 
 Liste des types de devoirs\
@@ -14,9 +19,32 @@ Vue limité à la semaine
 
 L'outil Classroom est très axé cours, les professeurs créent leur cours et les élèves suivent les cours qui leurs sont nécessaires (principe universitaire où les élèves peuvent choisir leur cours). L'idée est que les ajouts tels que les devoirs soient introduits par le professeur (à contrario de Caravel ou ce sont les élèves qui font ce travail).
 
-Quelques idées intéressantes :
+Features intéressantes :
 * Des annonces peuvent être faites pour la classe 
 * Il y a une notion de groupes, les devoirs peuvent être distribué à toute la classe ou alors à un groupe plus restreint
+
+## myHomework
+My homework est une webapp qui permet la gestion des devoirs personnels.
+
+Ajout d'un devoir
+![image](https://user-images.githubusercontent.com/6802086/108901513-404e4d00-761b-11eb-8924-6487a2137068.png)
+
+Vue centrale simple et efficace 
+![image](https://user-images.githubusercontent.com/6802086/108901691-7986bd00-761b-11eb-9ea9-803365636ba8.png)
+
+Vue calendrier (monthly)
+![image](https://user-images.githubusercontent.com/6802086/108901732-87d4d900-761b-11eb-82e4-f8c2be4f5d42.png)
+
+Vue semaine
+![image](https://user-images.githubusercontent.com/6802086/108901820-a3d87a80-761b-11eb-9dc1-5b3bf28ff36b.png)
+
+L'application rend les services nécessaires (ajout de devoirs) mais ne permet pas la collaboration, il y a beaucoup d'options qui se relèvent pas très utile dans la majorité des cas.
+
+Features intéressantes :
+* Affichage en semaine concise
+* Possibilité de rajouter un reminder
+* Ajout d'une notion "terminé"
+
 
 
 
