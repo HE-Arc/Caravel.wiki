@@ -1,5 +1,9 @@
-# TL;DR 
+# Synthèse TL;DR 
+Le marché est partagé en deux catégories : les applications de gestion de devoirs dans lesquelles l'étudiant est la source des devoirs qui y sont entrés et l'autre ou le prof en est la source.
 
+Pour la première catégorie, il existe actuellement beaucoup d'applications (surtout mobile) qui permettent à un étudiant de gérer ses devoirs mais celles-ci ne permettent pas la collaboration entre étudiants, en outre il n'est pas possible de partagé les devoirs avec quelqu'un d'autre.
+
+Pour la seconde catégorie, il existe quelques applications qui permettent au professeur d'entrer les devoirs pour un groupe d'élèves, ceux-ci peuvent donc alors tous consulter les devoirs. Le problème repose sur le fait que seul le professeur peut entrer les devoirs ainsi il limite la marge de manoeuvre des élèves ainsi que leur implication. Dans ces applications souvent un prof est responsable de sa matière et ne peut donc pas forcément rajouter des devoirs dans une autre matière (voir Google Classroom).
 
 # Sommaire 
 
