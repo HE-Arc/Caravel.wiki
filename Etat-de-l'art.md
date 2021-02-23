@@ -22,7 +22,7 @@ L'outil Classroom est très axé cours, les professeurs créent leur cours et le
 Features intéressantes :
 * Des annonces peuvent être faites pour la classe 
 * Il y a une notion de groupes, les devoirs peuvent être distribué à toute la classe ou alors à un groupe plus restreint
-* **Les devoirs sont synchronisés directement avec l'agenda Google ** 
+* **Les devoirs sont synchronisés directement avec l'agenda Google** 
 
 ## myHomework
 My homework est une webapp qui permet la gestion des devoirs personnels.
