@@ -1,1 +1,1 @@
-Projet mené dans le cadre du cours de développement web à la [HE-Arc, Neuchâtel](https://www.he-arc.ch/).
+[HE-Arc, Neuchâtel](https://www.he-arc.ch/).
