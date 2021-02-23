@@ -1,11 +1,11 @@
 # Synthèse TL;DR 
-Le marché est partagé en deux catégories : les applications de gestion de devoirs dans lesquelles l'étudiant est la source des devoirs qui y sont entrés et l'autre ou le prof en est la source.
+Le marché est partagé en deux catégories : les applications de gestion de devoirs dans lesquelles c'est l'étudiant qui entre les devoirs et l'autre catégorie où se sont les professeurs qui ajoutent les devoirs.
 
-Pour la première catégorie, il existe actuellement beaucoup d'applications (surtout mobile) qui permettent à un étudiant de gérer ses devoirs mais celles-ci ne permettent pas la collaboration entre étudiants, en outre il n'est pas possible de partagé les devoirs avec quelqu'un d'autre.
+Pour la première catégorie, il existe actuellement beaucoup d'applications (surtout mobile) qui permettent à un étudiant de gérer ses devoirs mais celles-ci ne permettent pas la collaboration entre étudiants, en outre il n'est pas possible de partager les devoirs avec quelqu'un d'autre.
 
-Pour la seconde catégorie, il existe quelques applications qui permettent au professeur d'entrer les devoirs pour un groupe d'élèves, ceux-ci peuvent donc alors tous consulter les devoirs. Le problème repose sur le fait que seul le professeur peut entrer les devoirs ainsi il limite la marge de manoeuvre des élèves ainsi que leur implication. Dans ces applications souvent un prof est responsable de sa matière et ne peut donc pas forcément rajouter des devoirs dans une autre matière (voir Google Classroom).
+Pour la seconde catégorie, il existe quelques applications qui permettent à un professeur d'entrer les devoirs pour un groupe d'élèves, ceux-ci peuvent donc alors tous consulter les devoirs. Le problème repose sur le fait que seul le professeur peuvent entrer les devoirs ainsi cela limite la marge de manœuvre des élèves ainsi que leur implication. Dans ces applications un prof est souvent responsable de sa matière et ne peut donc pas forcément rajouter des devoirs dans une autre matière (voir Google Classroom).
 
-# Sommaire 
+# Applications testées
 
 * Google Classroom (https://classroom.google.com/)
 * myHomework (https://myhomeworkapp.com/home)
