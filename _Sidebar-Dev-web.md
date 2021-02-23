@@ -3,6 +3,7 @@
 TB
 * [Etat de l'art](Etat-de-l'art)
 * [Problématique](Problématique)
+* [Journal de travail](Journal-de-travail)
 
 Dev web
 * [Home](Index)
