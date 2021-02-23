@@ -12,11 +12,13 @@ Permet de faire des annonces
 Vue limité à la semaine 
 ![image](https://user-images.githubusercontent.com/6802086/108861942-0d429400-75f0-11eb-97ac-7555cf34c23d.png)
 
-L'outil Classroom est très axé cours, les professeurs créent leur cours et les élèves suivent les cours qui leurs sont nécessaires (axé universitaire où les élèves peuvent choisir leur cours). L'idée est que les inputs tels que les devoirs soient introduits par le professeur (à contrario de Caravel ou ce sont les élèves).
+L'outil Classroom est très axé cours, les professeurs créent leur cours et les élèves suivent les cours qui leurs sont nécessaires (principe universitaire où les élèves peuvent choisir leur cours). L'idée est que les ajouts tels que les devoirs soient introduits par le professeur (à contrario de Caravel ou ce sont les élèves qui font ce travail).
 
 Quelques idées intéressantes :
 * Des annonces peuvent être faites pour la classe 
 * Il y a une notion de groupes, les devoirs peuvent être distribué à toute la classe ou alors à un groupe plus restreint
+
+
 
 
 
