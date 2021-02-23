@@ -1,1 +1,1 @@
-Caravel is a student project made @ [HE-Arc, Neuchâtel](https://www.he-arc.ch/).
+Caravel is a students project made @ [HE-Arc, Neuchâtel](https://www.he-arc.ch/).
