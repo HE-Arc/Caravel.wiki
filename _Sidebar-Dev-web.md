@@ -1,5 +1,12 @@
-[Home](home)
+**[Home](home)**
 
 TB
 
 Dev web
+* [Home](Index)
+  * [specifications](Specifications)
+  * [mockups](Mockups)
+  * [DevOps pipeline described here](DevOps-&-Integration)
+  * [google and gituhb API for login](https://github.com/HE-Arc/Caravel/wiki/Login-Google-Github----actions-%C3%A0-mener-pour-int%C3%A9gration-sur-serveur)
+  * [Caravel-presentation.pptx](https://github.com/HE-Arc/Caravel/files/5709587/Caravel-presentation.pptx)
+  * [list of improvement](https://github.com/HE-Arc/Caravel/wiki/Caravel-and-Beyond)
