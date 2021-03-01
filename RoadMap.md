@@ -23,12 +23,11 @@
 * Système de sujets(fil) dans les commentaires au niveau des tâches
   * Possibilité d'éditer les commentaires
 * Une vue récap/statistique globale pour un groupe
-* Approvisionnement automatique des groupes de classes (étudier la faisabilité)
-	* Préremplis avec certains professeurs comme membre
+
 
 ## Could have
 * PWA
-  * Possibilité de notification push 
+  * Possibilité de notification push
 * Possibilité pour un élève de mettre une tâche comme terminée pour lui uniquement
 * Partage des tâches privées avec certains membres
 * Gamification
@@ -38,6 +37,8 @@
 * Onglet "Mes tâches" pour qu'un utilisateur puisse retrouver facilement ses tâches créées
 * Contrôle édition d'une tâche simultanée (simpliste)
   * Empêcher la soumissions d'un formulaire si la date de modification a changé entre temps
+* Approvisionnement automatique des groupes de classes (étudier la faisabilité)
+	* Préremplis avec certains professeurs comme membre
 
 ## Won't have
 * Pas de gestion d'édition collaborative simultanée (web socket, style google docs)
