@@ -3,10 +3,16 @@ Le marché est partagé en deux catégories : les applications de gestion de dev
 
 Pour la première catégorie, il existe actuellement beaucoup d'applications (surtout mobile) qui permettent à un étudiant de gérer ses devoirs mais celles-ci ne permettent pas la collaboration entre étudiants, en outre il n'est pas possible de partager les devoirs avec quelqu'un d'autre.
 
-Pour la seconde catégorie, il existe quelques applications qui permettent à un professeur d'entrer les devoirs pour un groupe d'élèves, ceux-ci peuvent donc alors tous consulter les devoirs. Le problème repose sur le fait que seul le professeur peuvent entrer les devoirs ainsi cela limite la marge de manœuvre des élèves ainsi que leur implication. Dans ces applications un prof est souvent responsable de sa matière et ne peut donc pas forcément rajouter des devoirs dans une autre matière (voir Google Classroom).
+Pour la seconde catégorie, il existe quelques applications qui permettent à un professeur d'entrer des devoirs pour un groupe d'élèves, ceux-ci peuvent donc alors tous consulter les devoirs. Le problème repose sur le fait que seul le professeur peuvent entrer les devoirs ainsi cela limite la marge de manœuvre des élèves ainsi que leur implication. Dans ces applications un prof est souvent responsable de sa matière et ne peut donc pas forcément rajouter des devoirs dans une autre matière (voir Google Classroom).
 
 ## Positionnement de Caravel
-TODO
+Dans Caravel l'idée est de se positionner entre les deux mondes, les devoirs seront gérées par les membres d'une classe, chaque membre de la classe a donc la possibilité de renseigner un devoir sur la plateforme. Si celui-ci manque de précision, le professeur ou un élève peut y apporter une modification en tout temps afin d'éclaircir son contenu. Dans cette optique autant les profs que les élèves peuvent être une source devoirs ce qui change la dynamique des élèves par rapport aux applications habituelles.
+
+Un des souhait de Caravel est aussi de réunir tous les devoirs en un seul endroit, avec l'apparition des différents outils comme Moodle, Teams, l'intranet ou encore le file système, il est parfois très difficile de savoir ou chercher l'informations concernant un devoir. L'idée est donc de permettre aux membres de la classe de réunir les informations pertinentes en un seul endroit afin de gagner du temps. La contribution collaborative permet de facilité la transition à l'utilisation de Caravel, si par exemple un prof continue de distribuer ses exercices sous format pdf par des canaux obscures, il suffit qu'un seul élève soit au courant de l'information pour la transmettre aux autres en ajoutant les pdf sur Caravel.
+
+De plus Caravel pourra permettre d'ouvrir des fils de discussion au sein d'une tâche afin de demander de l'aide ou des éclaircissement sur un détail spécifique, l'idée est de permettre aux élèves de s'entraider sur une question et de partager en un seul lieu les différentes informations Q&A sur un devoir, évidemment les professeurs peuvent aussi répondre aux différents fils de discussion. 
+
+Enfin, l'outil permet aux élèves de toujours être à jour quant aux tâches à faire, en effet il arrive souvent qu'un élève oublie de noter un devoirs ou de détailler certains éléments, Caravel permet de réunir les connaissances des différents et des professeurs pour obtenir une base solide d'informations.
 
 # Applications testées
 
