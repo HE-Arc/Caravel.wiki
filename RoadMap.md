@@ -6,7 +6,7 @@
 * Rôles étudiant/professeur
   * Les profs pourront ajouter des tâches, elles ne seront alors pas modifiables par les élèves
   * Même chose pour une matière créée par un professeur
-* Ajout d'une vue en mois et en semaine style Outlook 
+* Ajout d'une vue en mois style Outlook 
   * Permet de naviguer sur d'anciennes semaines
   * Représentation visuelle des semaines "chargées" (défini dans un premier temps par les poids ECTS)
 * Séparation front/back end
@@ -24,7 +24,6 @@
   * Possibilité d'éditer les commentaires
 * Une vue récap/statistique globale pour un groupe
 
-
 ## Could have
 * PWA
   * Possibilité de notification push
@@ -38,7 +37,8 @@
 * Contrôle édition d'une tâche simultanée (simpliste)
   * Empêcher la soumissions d'un formulaire si la date de modification a changé entre temps
 * Approvisionnement automatique des groupes de classes (étudier la faisabilité)
-	* Préremplis avec certains professeurs comme membre
+  * Préremplis avec certains professeurs comme membre
+* Vue Semestrielle (voir Gantt)
 
 ## Won't have
 * Pas de gestion d'édition collaborative simultanée (web socket, style google docs)
