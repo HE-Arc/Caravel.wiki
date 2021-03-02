@@ -3,7 +3,7 @@
   * Prévoir la possibilité d'ajouter d'autres facilement langues (localisation)
 * Filtres sur les tâches dans les différentes vues
   * Filtres par titre, par sujet, par auteur
-* Rôles étudiant/professeur/administrateur
+* Rôles étudiant/professeur
   * Les profs pourront ajouter des tâches, elles ne seront alors pas modifiables par les élèves
   * Même chose pour une matière créée par un professeur
 * Ajout d'une vue en mois et en semaine style Outlook 
