@@ -5,6 +5,9 @@ Pour la première catégorie, il existe actuellement beaucoup d'applications (su
 
 Pour la seconde catégorie, il existe quelques applications qui permettent à un professeur d'entrer les devoirs pour un groupe d'élèves, ceux-ci peuvent donc alors tous consulter les devoirs. Le problème repose sur le fait que seul le professeur peuvent entrer les devoirs ainsi cela limite la marge de manœuvre des élèves ainsi que leur implication. Dans ces applications un prof est souvent responsable de sa matière et ne peut donc pas forcément rajouter des devoirs dans une autre matière (voir Google Classroom).
 
+## Positionnement de Caravel
+TODO
+
 # Applications testées
 
 * Google Classroom (https://classroom.google.com/)
