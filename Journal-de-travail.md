@@ -1,3 +1,20 @@
+# 02.03.2021
+* Séance avec Grunenwald et Alex
+PV : 
+* Authentification 
+  * LDAP
+  * voir Nicolas Sommer
+  * Détails technique sur les tokens voir Alex
+* Clarification sur la gestion des rôles
+  * les profs seront des sortes de modérateurs
+* Approvisionnement
+  * pas un grand intérêt, à mettre de côté pour le moment
+
+
+# 01.03.2021
+* Présentation de Caravel au INF IIE3-a
+* Ajout de la roadmap et réorganisation des points
+
 ## 23.02.2021
 * Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
   * Prise de connaissance du contexte
