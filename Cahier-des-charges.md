@@ -17,3 +17,6 @@ Succinctement les buts sont les suivants :
 * Réunir en un seul endroit toutes les informations relatives au travail qui doit être effectuer par l'étudiant et ainsi éviter l'utilisation de différents canaux
 * Aider les élèves a mieux s'organiser en ayant une place qui réuni toutes les informations à l'exécution correcte de leur travail
 * Proposer une plateforme de collaboration entre étudiants et professeurs sur des tâches via des échanges questions/réponses
+
+## Contraintes éventuelles
+N/A
