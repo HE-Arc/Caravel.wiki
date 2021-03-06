@@ -28,7 +28,6 @@
   * Possibilité de notification push
 * Possibilité pour un élève de mettre une tâche comme terminée pour lui uniquement
 * Partage des tâches privées avec certains membres
-* Gamification
 * Enrichir l'éditeur de texte 
   * ajouter des mentions type @membre, #idTache
 * Gestion des paramètres de notifications
