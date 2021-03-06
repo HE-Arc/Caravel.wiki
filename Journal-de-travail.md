@@ -1,3 +1,7 @@
+# 06.03.2021
+* Cahier des charges
+* Planning (Gantt)
+
 # 02.03.2021
 * Séance avec Grunenwald et Alex
 PV : 
