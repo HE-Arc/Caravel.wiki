@@ -8,7 +8,6 @@
   * Même chose pour une matière créée par un professeur
 * Ajout d'une vue en mois style Outlook 
   * Permet de naviguer sur d'anciennes semaines
-  * Représentation visuelle des semaines "chargées" (défini dans un premier temps par les poids ECTS)
 * Séparation front/back end
   * Passage en VueJS, Laravel en backend
 * Analyse & intégration des feedbacks reçus pendant le semestre de printemps
