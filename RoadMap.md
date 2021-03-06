@@ -23,6 +23,7 @@
 * Système de sujets(fil) dans les commentaires au niveau des tâches
   * Possibilité d'éditer les commentaires
 * Une vue récap/statistique globale pour un groupe
+* Ajout de la représentation de la charge de travail
 
 ## Could have
 * PWA
