@@ -21,7 +21,6 @@
 * Authentification interne (LDAP)
 * Système de sujets(fil) dans les commentaires au niveau des tâches
   * Possibilité d'éditer les commentaires
-* Une vue récap/statistique globale pour un groupe
 * Ajout de la représentation de la charge de travail
 
 ## Could have
@@ -39,6 +38,7 @@
 * Approvisionnement automatique des groupes de classes (étudier la faisabilité)
   * Préremplis avec certains professeurs comme membre
 * Vue Semestrielle (voir Gantt)
+* Une vue récap/statistique globale pour un groupe
 
 ## Won't have
 * Pas de gestion d'édition collaborative simultanée (web socket, style google docs)
