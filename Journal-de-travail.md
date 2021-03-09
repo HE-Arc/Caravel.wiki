@@ -1,9 +1,15 @@
+# 09.03.2021
+* Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
+
+### prochaine séance
+* Discussion API Documentation
+
 # 06.03.2021
 * Cahier des charges
 * Planning (Gantt)
 
 # 02.03.2021
-* Séance avec Grunenwald et Alex
+* Séance avec MM. GrunenWald et Wohlfahrt
 PV : 
 * Authentification 
   * LDAP
