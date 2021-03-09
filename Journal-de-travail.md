@@ -1,5 +1,6 @@
 # 09.03.2021
 * Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
+* Modification sur du planning (Gantt)
 
 ### Points prochaine séance
 * Discussion API Documentation
