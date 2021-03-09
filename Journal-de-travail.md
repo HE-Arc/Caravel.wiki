@@ -1,7 +1,7 @@
 # 09.03.2021
 * Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
 
-### prochaine séance
+### Points prochaine séance
 * Discussion API Documentation
 
 # 06.03.2021
