@@ -8,7 +8,7 @@
   * [Handling data at the edge of your Vue.js application](https://medium.com/@vinicius0026/handling-data-at-the-edge-of-your-vue-js-application-1872782d391a)
 
 # 11.03.2021
-* Création du rapport 
+* Création du rapport sur word + mise en page initiale
 * Formation sur Swagger
   * Test de swagger sur un autre projet web (Zest) https://app.swaggerhub.com/apis-docs/M4n0x/Zest/ALPHA
 
