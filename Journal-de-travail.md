@@ -1,3 +1,6 @@
+# 16.03.2021
+Séance avec MM. GrunenWald et Wohlfahrt
+
 # 13.03.2021
 * Création mini POC Vuejs + TypeScript 
 * Lecture des articles pour l'inclusion de TypeScript sur vuejs 2
@@ -13,7 +16,7 @@
   * Test de swagger sur un autre projet web (Zest) https://app.swaggerhub.com/apis-docs/M4n0x/Zest/ALPHA
 
 # 09.03.2021
-* Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
+* Séance avec MM. Grunenwald, M'Poy et Wohlfahrt
 * Modification sur du planning (Gantt)
 * Informations sur swagger
 * Informations sur l'auth LDAP
