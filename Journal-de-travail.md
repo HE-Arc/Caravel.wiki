@@ -1,5 +1,5 @@
 # 16.03.2021
-Séance avec MM. GrunenWald et Wohlfahrt
+Séance avec MM. Grunenwald et Wohlfahrt
 
 # 13.03.2021
 * Création mini POC Vuejs + TypeScript 
