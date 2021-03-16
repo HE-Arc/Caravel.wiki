@@ -1,3 +1,16 @@
+# 13.03.2021
+* Création mini POC Vuejs + TypeScript 
+* Lecture des articles pour l'inclusion de TypeScript sur vuejs 2
+  * [Adopting TypeScript in your Vue.js Application in a sane way](https://medium.com/swlh/adopting-typescript-in-your-vue-js-application-in-a-sane-way-d6bd31757fe5)
+  * [Properly typed Vuex Store](https://medium.com/swlh/properly-typed-vuex-stores-427bf4c6a3d1)
+  * [Modularizing the logic of your Vue.js application](https://medium.com/swlh/modularizing-the-logic-of-your-vue-js-application-5b920e17c25e)
+  * [Data-driven components](https://medium.com/@vinicius0026/data-driven-components-2ab02ccbf204)
+  * [Handling data at the edge of your Vue.js application](https://medium.com/@vinicius0026/handling-data-at-the-edge-of-your-vue-js-application-1872782d391a)
+
+# 11.03.2021
+* Création du rapport 
+* Formation sur Swagger
+
 # 09.03.2021
 * Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
 * Modification sur du planning (Gantt)
