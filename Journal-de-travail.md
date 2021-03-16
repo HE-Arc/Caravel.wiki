@@ -10,6 +10,7 @@
 # 11.03.2021
 * Création du rapport 
 * Formation sur Swagger
+  * Test de swagger sur un autre projet web (Zest) https://app.swaggerhub.com/apis-docs/M4n0x/Zest/ALPHA
 
 # 09.03.2021
 * Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
