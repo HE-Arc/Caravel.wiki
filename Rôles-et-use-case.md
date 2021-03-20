@@ -20,3 +20,10 @@ Les rôles suivants n'auront pas de droits particuliers le but de l'application 
 ## Schéma des droits 
 ![image](https://user-images.githubusercontent.com/6802086/111867956-a064b480-8977-11eb-874e-2083720d4cdd.png)
 
+# Use cases
+
+## Tâches
+Pour le schéma suivant, il tenir compte du fait qu'un "Utilisateur" est un "Membre du groupe" et qu'un modérateur est également un "Membre du groupe"
+
+![image](https://user-images.githubusercontent.com/6802086/111870822-26d4c280-8987-11eb-8188-ee6dc33f47b7.png)
+
