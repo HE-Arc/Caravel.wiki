@@ -1,9 +1,9 @@
 ## Rôles fonctionnels : 
-*   Administrateur
+*   Administrateur (leader) 
 *   Modérateur
 
 ### Administrateur de la plateforme
-Permet de gérer les paramètres globaux de l'application, permet de gérer (suppression, renommage, etc...) les groupes au cas où il y aurait un problème.
+Permet de gérer les paramètres du groupe (suppression, renommage, etc...).
 
 Ce rôle englobe les droits de modérations
 
@@ -31,5 +31,9 @@ Pour la bonne compréhension des schéma qui vont suivre, il tenir compte du fai
 
 #Fil de discussion
 ![image](https://user-images.githubusercontent.com/6802086/111871717-efb4e000-898b-11eb-94bb-bb041c166cf8.png)
+
+# Notification
+Les paramètres de notifications seront globalement et non spécifique à une tâche ou groupe
+![image](https://user-images.githubusercontent.com/6802086/111880242-927c5700-89aa-11eb-9156-614bebfd27a0.png)
 
 *Les différents schémas ont été produit avec l'outil "Visual Paradigm community edition"*
