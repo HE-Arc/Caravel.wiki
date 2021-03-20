@@ -29,10 +29,10 @@ Pour la bonne compréhension des schéma qui vont suivre, il tenir compte du fai
 ## Sujet
 ![image](https://user-images.githubusercontent.com/6802086/111871279-5e446e80-8989-11eb-996f-35bf6b6afe45.png)
 
-#Fil de discussion
+## Fil de discussion
 ![image](https://user-images.githubusercontent.com/6802086/111871717-efb4e000-898b-11eb-94bb-bb041c166cf8.png)
 
-# Notification
+## Notification
 Les paramètres de notifications seront globalement et non spécifique à une tâche ou groupe
 ![image](https://user-images.githubusercontent.com/6802086/111880242-927c5700-89aa-11eb-9156-614bebfd27a0.png)
 
