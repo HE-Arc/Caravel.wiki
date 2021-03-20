@@ -30,6 +30,6 @@ Pour la bonne compréhension des schéma qui vont suivre, il tenir compte du fai
 ![image](https://user-images.githubusercontent.com/6802086/111871279-5e446e80-8989-11eb-996f-35bf6b6afe45.png)
 
 #Fil de discussion
-
+![image](https://user-images.githubusercontent.com/6802086/111871717-efb4e000-898b-11eb-94bb-bb041c166cf8.png)
 
 *Les différents schémas ont été produit avec l'outil "Visual Paradigm community edition"*
