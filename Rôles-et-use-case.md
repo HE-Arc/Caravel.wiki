@@ -1,4 +1,4 @@
-## Rôles fonctionnels : 
+## Rôles fonctionnels (A discuter) : 
 *   Administrateur (leader) 
 *   Modérateur
 
