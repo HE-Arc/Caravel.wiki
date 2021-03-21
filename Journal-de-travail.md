@@ -1,5 +1,5 @@
 # 20-21.03.2021
-* Ajout des rôles 
+* Ajout description des rôles 
 * Création des différents use cases
    * Tâche
    * Notification
