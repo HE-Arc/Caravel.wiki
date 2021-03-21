@@ -8,6 +8,9 @@
    * Filtre
    * Groupe
 
+### A discuter : 
+* Gestion des rôles modérateurs et administrateur
+
 # 16.03.2021
 Séance avec MM. Grunenwald et Wohlfahrt
 
