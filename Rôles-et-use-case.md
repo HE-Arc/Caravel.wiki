@@ -42,6 +42,6 @@ Les paramètres de notifications seront globalement et non spécifique à une t�
 
 ## Login 
 
-![image](https://user-images.githubusercontent.com/6802086/111917110-7d70f800-8a7e-11eb-9637-51ca8fb11e18.png)
+![image](https://user-images.githubusercontent.com/6802086/111917134-a0031100-8a7e-11eb-9688-709244b89570.png)
 
 *Les différents schémas ont été produit avec l'outil "Visual Paradigm community edition"*
