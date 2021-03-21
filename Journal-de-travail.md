@@ -1,3 +1,13 @@
+# 20 et 21.03.2021
+* Ajout des rôles 
+* Création des différents use cases
+   * Tâche
+   * Notification
+   * Sujet
+   * Fil de discussion
+   * Filtre
+   * Groupe
+
 # 16.03.2021
 Séance avec MM. Grunenwald et Wohlfahrt
 
