@@ -36,4 +36,8 @@ Pour la bonne compréhension des schéma qui vont suivre, il tenir compte du fai
 Les paramètres de notifications seront globalement et non spécifique à une tâche ou groupe
 ![image](https://user-images.githubusercontent.com/6802086/111880242-927c5700-89aa-11eb-9156-614bebfd27a0.png)
 
+## Filtre
+
+![image](https://user-images.githubusercontent.com/6802086/111908970-96b47d00-8a5b-11eb-8eb6-e88bdbc9e12b.png)
+
 *Les différents schémas ont été produit avec l'outil "Visual Paradigm community edition"*
