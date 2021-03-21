@@ -23,7 +23,7 @@ Les rôles suivants n'auront pas de droits particuliers le but de l'application 
 # Use cases
 Pour la bonne compréhension des schéma qui vont suivre, il tenir compte du fait qu'un "Utilisateur" est un "Membre du groupe" et qu'un modérateur est également un "Membre du groupe". De plus l'utilisateur est considéré comme un "auteur" de l'élément.
 
-## Tâches
+## Tâche
 ![image](https://user-images.githubusercontent.com/6802086/111870822-26d4c280-8987-11eb-8188-ee6dc33f47b7.png)
 
 ## Sujet
