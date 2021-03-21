@@ -12,7 +12,10 @@
 * Gestion des rôles modérateurs et administrateur
 
 # 16.03.2021
-Séance avec MM. Grunenwald et Wohlfahrt
+* Séance avec MM. Grunenwald et Wohlfahrt
+  * Présentation du Gantt re-travaillé
+  * Présentation test de Swagger avec Zest
+  * Validation du CdC
 
 # 13.03.2021
 * Création mini POC Vuejs + TypeScript 
