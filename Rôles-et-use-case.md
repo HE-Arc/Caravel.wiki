@@ -1,30 +1,24 @@
-## Rôles fonctionnels (A discuter) : 
-*   Administrateur (leader) 
-*   Modérateur
+## Rôles fonctionnels : 
+*   Administrateur (leader)
 
-### Administrateur de la plateforme
-Permet de gérer les paramètres du groupe (suppression, renommage, etc...).
-
-Ce rôle englobe les droits de modérations
-
-### Modérateur
-Permet de gérer les différents tâches (pas simplement l'édition mais aussi la suppression) ainsi que gérer les différents fils de discussions.
+### Administrateur du groupe
+Permet de gérer les paramètres du groupe (suppression, renommage, etc...) ainsi que de gérer les différents membres du groupes (suppression d'un membre).
 
 ## Rôles sémantiques 
 Les rôles suivants n'auront pas de droits particuliers le but de l'application étant de permettre la collaboration directe entre les deux différents rôles, cependant les actions des professeurs seront mises en avant typiquement dans les fils de discussions.
 
 *   Professeur
+    * Ajout : les professeurs pourront d'office accéder aux groupes de "classe"
 *   Elève
 *   Guest
-
-## Schéma des droits 
+    * Si le statuts de l'utilisateur n'a pas pu être identifié
 
 
 # Use cases
 Pour la bonne compréhension des schéma qui vont suivre, il tenir compte du fait qu'un "Utilisateur" est un "Membre du groupe" et qu'un modérateur est également un "Membre du groupe". De plus l'utilisateur est considéré comme un "auteur" de l'élément.
 
 ## Tâche
-![image](https://user-images.githubusercontent.com/6802086/111870822-26d4c280-8987-11eb-8188-ee6dc33f47b7.png)
+![image](https://user-images.githubusercontent.com/6802086/112157598-a8c32680-8be7-11eb-85b6-6a07eaa12ff4.png)
 
 ## Sujet
 ![image](https://user-images.githubusercontent.com/6802086/111871279-5e446e80-8989-11eb-996f-35bf6b6afe45.png)
