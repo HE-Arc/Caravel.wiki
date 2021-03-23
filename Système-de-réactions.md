@@ -2,4 +2,9 @@ Le système de réactions sur les tâches a pour but de signaler la présence d'
 
 Pour ce faire nous allons définir une base de réactions qui sera la même sur toutes les tâches et que les élèves pourront utiliser. Il est important que cette base soit commune à toutes les tâches afin que les élèves puissent bien cerner leur utilisation.
 
+La liste exhaustives des réactions
+
+* ⏲️ Trop Long
+* 🧠 Trop Complexe
+* 🎯 Manque de précision
  
