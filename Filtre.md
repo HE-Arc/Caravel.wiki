@@ -1,0 +1,18 @@
+# Filtre
+Le permet de filtre les différentes vues contenant des tâches à afficher, il y a actuellement déjà plusieurs vues contenants des tâches de manière non exhaustives : 
+* Vue upcoming
+* Vue semaine
+* Vue Mois
+* Vue Semestrielle
+
+Le filtre sera si possible transversal, c'est à dire que l'application d'un filtre sur une vue applique le filtre sur toutes les autres vues, de manière à ce que l'utilisateur n'ait pas à remplir le filtre à chaque fois qu'il change la vue. Un option possible serait de sauvegarder les filtres utilisé par l'utilisateur dans le Session Storage du browser.
+
+## Liste des filtres 
+Voici une liste exhaustives des filtres qui seront disponibles dans l'application :
+
+* Par sujet
+* Par auteur
+* Par titre (texte entré par l'utilisateur)
+* Par type de tâches (Projet, Assignement, CP/Examen)
+
+Un bouton sera disponible pour réinitialiser les filtres appliqués.
