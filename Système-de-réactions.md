@@ -4,7 +4,11 @@ Pour ce faire nous allons définir une base de réactions qui sera la même sur 
 
 La liste exhaustives des réactions
 
-* ⏲️ Trop Long
-* 🧠 Trop Complexe
-* 🎯 Manque de précision
+* ⏲️ Trop long
+* 🧠 Trop complexe
+* 🎯 Manque d'informations
+* 📍  Je suis perdu
+* ⚡ 
+* 💡 
+
  
