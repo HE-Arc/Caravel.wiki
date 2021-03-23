@@ -4,6 +4,7 @@
      * Groupe "classe" -> cooptation pour les élèves, les profs obtiennent l'accès directe (càd sans cooptage)
      * Groupe privé -> cooptation pour tous
   * Historique d'actions visibles par les membres du groupe
+  * Vue globale par classe avec les matières sous lesquelles on est abonné 
 
 # 20-21.03.2021
 * Ajout description des rôles 
