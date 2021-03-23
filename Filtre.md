@@ -1,4 +1,3 @@
-# Filtre
 Le permet de filtre les différentes vues contenant des tâches à afficher, il y a actuellement déjà plusieurs vues contenants des tâches de manière non exhaustives : 
 * Vue upcoming
 * Vue semaine
