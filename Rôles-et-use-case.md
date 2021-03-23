@@ -18,7 +18,7 @@ Les rôles suivants n'auront pas de droits particuliers le but de l'application 
 *   Guest
 
 ## Schéma des droits 
-![image](https://user-images.githubusercontent.com/6802086/111867956-a064b480-8977-11eb-874e-2083720d4cdd.png)
+
 
 # Use cases
 Pour la bonne compréhension des schéma qui vont suivre, il tenir compte du fait qu'un "Utilisateur" est un "Membre du groupe" et qu'un modérateur est également un "Membre du groupe". De plus l'utilisateur est considéré comme un "auteur" de l'élément.
