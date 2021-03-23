@@ -1,3 +1,10 @@
+# 23.03.2021
+* Séance avec MM. Grunenwald et Wohlfahrt
+  * Définir deux types de groupes :
+     * Groupe "classe" -> cooptation pour les élèves, les profs obtiennent l'accès directe (càd sans cooptage)
+     * Groupe privé -> cooptation pour tous
+  * Historique d'actions visibles par les membres du groupe
+
 # 20-21.03.2021
 * Ajout description des rôles 
 * Création des différents use cases
