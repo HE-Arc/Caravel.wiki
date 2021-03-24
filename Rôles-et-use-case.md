@@ -11,7 +11,7 @@ Les rôles suivants n'auront pas de droits particuliers le but de l'application 
     * Ajout : les professeurs pourront d'office accéder aux groupes de "classe"
 *   Elève
 *   Guest
-    * Si le statuts de l'utilisateur n'a pas pu être identifié
+    * Si le statut de l'utilisateur n'a pas pu être défini
 
 
 # Use cases
