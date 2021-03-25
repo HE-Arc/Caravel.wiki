@@ -1,3 +1,3 @@
 # Planning Gantt
 
-![image](image\Planning.png)
+[[image/Planning.png]]
