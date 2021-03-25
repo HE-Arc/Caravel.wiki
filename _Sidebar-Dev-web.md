@@ -6,7 +6,7 @@ TB
 * [Problématique](Problématique)
 * [Journal de travail](Journal-de-travail)
 * [RoadMap](RoadMap)
-* [Rôles-et-use-case](Rôles et use cases)
+* [Rôles et use case](Rôles-et-use-case)
 
 Dev web
 * [Home](Index)
