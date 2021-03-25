@@ -6,3 +6,4 @@
 * [Journal de travail](Journal-de-travail)
 * [RoadMap](RoadMap)
 * [Rôles et use case](Rôles-et-use-case)
+* [Planning](Planning)
