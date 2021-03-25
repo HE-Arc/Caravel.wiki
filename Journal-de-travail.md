@@ -1,3 +1,7 @@
+# 25.03.2021
+* Update Wiki Rôle et uses case
+* Ajout du planning dans le wiki
+
 # 23.03.2021
 * Séance avec MM. Grunenwald et Wohlfahrt
   * Définir deux types de groupes :
