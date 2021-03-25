@@ -1,3 +1,3 @@
-# Planning Gantt
+## Gantt
 
 [[image/Planning.png]]
