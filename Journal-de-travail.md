@@ -1,3 +1,8 @@
+# 27.03.2021
+* Description du système de réactions
+  * Recherche dans la littérature scientifique afin de comprendre les raisons d'un échec à terminer des devoirs
+* Description des filtres de recherche
+
 # 25.03.2021
 * Update Wiki Rôle et uses case
 * Ajout du planning dans le wiki
