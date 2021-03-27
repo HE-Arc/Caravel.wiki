@@ -12,6 +12,6 @@ Voici une liste exhaustives des filtres qui seront disponibles dans l'applicatio
 * Par sujet
 * Par auteur
 * Par titre (texte entré par l'utilisateur)
-* Par type de tâches (Projet, Assignement, CP/Examen)
+* Par type de tâches (Projet, Devoir, CP/Examen)
 
 Il sera possible en tout temps de réinitialiser les filtres appliqués.
