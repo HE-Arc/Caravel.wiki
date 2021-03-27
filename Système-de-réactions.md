@@ -16,6 +16,8 @@ La liste exhaustives des réactions :
 * 📑 Peu d'intérêt
    * Par exemple pas de feedback, l'étudiant ne voit pas d'intérêt de s'investir
 
+L'idée des réactions est de rester global et non spécifique afin de pouvoir choisir rapidement un critère d'appréciation et de ne pas perdre de temps à chercher la réaction la plus adéquate.
+
 ## Trigger les réactions 
 Afin de pousser les utilisateurs a réagir sur les différents devoirs, un système de trigger sera mis en place, en substance, il s'agira de regarder les tâches terminées dans un certains laps de temps très court (1-2 jours) selon un taux de probabilité défini : notifier l'utilisateur afin qu'il réagisse à une tâche, la réaction n'est pas obligatoire.
 
