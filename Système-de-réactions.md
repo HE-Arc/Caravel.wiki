@@ -14,7 +14,7 @@ La liste exhaustives des réactions :
 * 🤷 Lien avec le cours pas clair 
    * l'intérêt n'est pas clair, pas assez motivée, l'importance du devoir n'est pas comprise par l'étudiant
 * 📑 Peu d'intérêt
-   * Par exemple pas de feedback, l'étudiant n'y voit pas d'intérêt de s'investir 
+   * Par exemple pas de feedback, l'étudiant ne voit pas d'intérêt de s'investir
 
 ## Trigger les réactions 
 Afin de pousser les utilisateurs a réagir sur les différents devoirs, un système de trigger sera mis en place, en substance, il s'agira de regarder les tâches terminées dans un certains laps de temps très court (1-2 jours) selon un taux de probabilité défini : notifier l'utilisateur afin qu'il réagisse à une tâche, la réaction n'est pas obligatoire.
