@@ -14,4 +14,4 @@ Voici une liste exhaustives des filtres qui seront disponibles dans l'applicatio
 * Par titre (texte entré par l'utilisateur)
 * Par type de tâches (Projet, Assignement, CP/Examen)
 
-Un bouton sera disponible pour réinitialiser les filtres appliqués.
+Il sera possible en tout temps de réinitialiser les filtres appliqués.
