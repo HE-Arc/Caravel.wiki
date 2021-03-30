@@ -2,7 +2,7 @@
 * Séance avec MM. Grunenwald et Wohlfahrt
    * Voir pour faire une introduction de l'application aux nouveaux utilisateurs
       * "Tour guide" avec intro.js ou https://shepherdjs.dev/
-      * Créer une tâche pas défaut pour chaque utilisateur en privée qui contient dans la description des éléments d'utilisation de l'application
+      * Créer une tâche par défaut qui contient dans la description des éléments d'utilisation de l'application (lors de la création d'un groupe)
    * Notifications
       * Voir les possibilités de PWA (android, iphone?) 
       * Possibilité de syncro les calendars avec Exchange
