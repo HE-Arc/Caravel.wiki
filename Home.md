@@ -7,3 +7,5 @@
 * [RoadMap](RoadMap)
 * [Rôles et use case](Rôles-et-use-case)
 * [Planning](Planning)
+* [Gestion des filtres](Gestion-des-filtres)
+* [Système de réactions](Système-de-réactions)
