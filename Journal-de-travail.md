@@ -1,3 +1,20 @@
+# 30.03.2021
+* Séance avec MM. Grunenwald et Wohlfahrt
+   * Voir pour faire une introduction de l'application aux nouveaux utilisateurs
+      * "Tour guide" avec intro.js ou https://shepherdjs.dev/
+      * Créer une tâche pas défaut pour chaque utilisateur en privée qui contient dans la description des éléments d'utilisation de l'application
+   * Notifications
+      * Voir les possibilités de PWA (android, iphone?) 
+      * Possibilité de syncro les calendars avec Exchange
+      * Voir M. Laoun
+   * Système de réactions
+      * Les réactions seront anonymes sachant que connaitre l'utilisateur n'a pas de plus value, il faudra informer l'utilisateur que ce vote est anonyme
+      * Les utilisateurs pourront mettre plusieurs réactions pour permettre d'affiner la ou les problématiques rencontrées
+   * Faire attention au acessToken d'authentification
+      * Pas de local Storage, Session Storage s'efface quand l'utilisateur se déconnecte
+      * Voir faisabilité : cookie header only 
+
+
 # 27.03.2021
 * Description du système de réactions
   * Recherche dans la littérature scientifique afin de comprendre les raisons d'un échec à terminer des devoirs
