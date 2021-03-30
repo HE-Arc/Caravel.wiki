@@ -12,7 +12,8 @@
       * Les utilisateurs pourront mettre plusieurs réactions pour permettre d'affiner la ou les problématiques rencontrées
    * Faire attention au token d'authentification
       * Pas de local Storage, Session Storage s'efface quand l'utilisateur se déconnecte
-      * Voir faisabilité : cookie header only 
+      * Voir faisabilité : cookie header only
+      * Dans l'ensemble pas une priorité, les informations de Caravel n'étant pas sensible sur le principe
 
 
 # 27.03.2021
