@@ -1,6 +1,6 @@
 # 30.03.2021
 * Séance avec MM. Grunenwald et Wohlfahrt
-   * Voir pour faire une introduction de l'application aux nouveaux utilisateurs
+   * Etudier la possiblité de faire une introduction de l'application aux nouveaux utilisateurs
       * "Tour guide" avec intro.js ou https://shepherdjs.dev/
       * Créer une tâche par défaut qui contient dans la description des éléments d'utilisation de l'application (lors de la création d'un groupe)
    * Notifications
