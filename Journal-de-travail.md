@@ -10,7 +10,7 @@
    * Système de réactions
       * Les réactions seront anonymes sachant que connaitre l'utilisateur n'a pas de plus value, il faudra informer l'utilisateur que ce vote est anonyme
       * Les utilisateurs pourront mettre plusieurs réactions pour permettre d'affiner la ou les problématiques rencontrées
-   * Faire attention au acessToken d'authentification
+   * Faire attention au token d'authentification
       * Pas de local Storage, Session Storage s'efface quand l'utilisateur se déconnecte
       * Voir faisabilité : cookie header only 
 
