@@ -1,7 +1,7 @@
 # 30.03.2021
 * Séance avec MM. Grunenwald et Wohlfahrt
    * Etudier la possiblité de faire une introduction de l'application aux nouveaux utilisateurs
-      * "Tour guide" avec intro.js ou https://shepherdjs.dev/
+      * "Tour guide" avec intro.js, https://shepherdjs.dev/ ou encore https://kamranahmed.info/driver.js/ (à voir aussi celui qui s'intègre le mieux avec VueJs)
       * Créer une tâche par défaut qui contient dans la description des éléments d'utilisation de l'application (lors de la création d'un groupe)
    * Notifications
       * Voir les possibilités de PWA (android, iphone?) 
