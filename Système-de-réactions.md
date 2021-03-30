@@ -24,8 +24,12 @@ Afin de pousser les utilisateurs a réagir sur les différents devoirs, un syst�
 ## Questions review
 * Anonymiser les résultats ?
    * Permet aux utilisateurs de s'exprimer librement sans qu'ils ne soient jugés par les autres
+   * **Décision séance du 30.03.2021**
+      * Les résultats seront anonymisés car le contraire pourrait péjorer les réactions des étudiants. De plus le fait de les anonymiser n'apporte pas de désavantages concrets 
 * Permettre de multiple réactions ?
    * Limiter à une réaction pour aider à cerner la plus grande problématique car le choix limité pousse à la réflexion
+   * **Décision séance du 30.03.2021**
+      * Les réactions ne seront pas limitées afin que l'utilisateur puisse choisir plusieurs critères afin de mieux cerner la problématique 
 
 
 
