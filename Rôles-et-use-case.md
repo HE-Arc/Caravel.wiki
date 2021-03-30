@@ -10,7 +10,7 @@ Les rôles suivants n'auront pas de droits particuliers le but de l'application 
 *   Professeur
     * Ajout : les professeurs pourront d'office accéder aux groupes de "classe"
 *   Elève
-    * Status par défaut s'il n'a pas pu être défini
+    * Rôle par défaut s'il n'a pas pu être défini
 
 
 # Use cases
