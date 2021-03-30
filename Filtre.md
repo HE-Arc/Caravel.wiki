@@ -14,5 +14,6 @@ Voici une liste exhaustives des filtres qui seront disponibles dans l'applicatio
 * Par texte (texte entré par l'utilisateur, recherche dans le titre + description)
 * Par type de tâches (Projet, Devoir, CP/Examen)
 * Par état (clos/ouvert -> passé/futur)
+* Par privé/publique
 
 Il sera possible en tout temps de réinitialiser les filtres appliqués.
