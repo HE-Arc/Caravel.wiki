@@ -29,5 +29,5 @@ Les différentes notifications seront paramétrable depuis le compte de l'utilis
 * https://medium.com/@n11sh1/how-to-build-pwa-w-vue-cli-3-service-workers-add-to-home-screen-push-notifications-b519c49e142d
 * https://gist.github.com/echr/a1195e083e6ff4f980698fa06ebfefc3
 
-Utilisation de Firebase Cloud Messaging
+Utilisation de [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging)
 
