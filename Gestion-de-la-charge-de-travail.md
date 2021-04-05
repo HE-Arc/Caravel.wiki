@@ -13,7 +13,7 @@ Les projets sont calculés de deux manières différentes car on comptabilise un
 ### Normalisation
 Le nombre de crédit ne sera pas normalisé car tous les cours ne seront pas forcément présents en tout temps et donc il ne serait pas possible d'avoir une normalisation linéaire si des sujets viennent s'ajouter au fur et à mesure (dans le cadre où ces infos ne seraient pas calculée en temps réel)
 
-## Gestion des extremums
+### Gestion des extremums
 
 Le score de certaines semaines risque de poser certains problèmes, il faut donc éviter les extremums afin d'avoir une tendance qui plus cohérente. Pour cela, la médiane des semaines sera utilisée pour évaluer si une semaine est plus ou moins chargée
 
