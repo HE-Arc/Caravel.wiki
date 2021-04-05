@@ -16,7 +16,7 @@ Le nombre de crédit ne sera pas normalisé car tous les cours ne seront pas for
 
 ## Gestion des extremums
 
-Le score de certaines semaines risque de poser certains problèmes, il faut donc éviter les extremums afin d'avoir une tendance qui serait plus juste. Pour cela, la médiane des semaines sera utilisée pour évaluer si une semaine est plus ou moins chargée
+Le score de certaines semaines risque de poser certains problèmes, il faut donc éviter les extremums afin d'avoir une tendance qui plus cohérente. Pour cela, la médiane des semaines sera utilisée pour évaluer si une semaine est plus ou moins chargée
 
 
 
