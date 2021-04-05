@@ -8,7 +8,7 @@ Les détails des calculs sont disponibles dans la figure suivante :
 ![image](https://user-images.githubusercontent.com/6802086/113597006-5c420700-963b-11eb-9910-8a4a92786aff.png)
 
 ### Comptabilisation des projets 
-Les projets sont calculés de deux manières différentes car on comptabilise un projet sur lequel on doit travailler mais qui n'est à rendre cette semaine (flux normal) et un projet qui est à rendre dans le semaine qui engendre en général plus de travail que d'habitude.
+Les projets sont calculés de deux manières différentes car on comptabilise un projet sur lequel on doit travailler mais qui n'est pas à rendre cette semaine et un projet qui est à rendre dans le semaine qui engendre en général plus de travail que d'habitude.
 
 ### Normalisation
 Le nombre de crédit ne sera pas normalisé car tous les cours ne seront pas forcément présents en tout temps et donc il ne serait pas possible d'avoir une normalisation linéaire si des sujets viennent s'ajouter au fur et à mesure (dans le cadre où ces infos ne seraient pas calculée en temps réel)
