@@ -1,4 +1,4 @@
-La charge de travail sera estimée de la manière suivante : chaque branche accueillera un nouveau paramètre, le nombre de crédits ETCS (un crédit représente une charge de travail d'environ 25 à 30 heures de travail). Ces crédits serviront de critère de pondération pour les différentes branches. 
+Afin de mieux estimer la charge de travail chaque branche accueillera un nouveau paramètre, le nombre de crédits ETCS (un crédit représente une charge de travail d'environ 25 à 30 heures de travail). Ces crédits serviront de critère de pondération pour les différentes branches. 
 
 ### Indicateurs
 A partir de ces données une cotation **par semaine** sera créer : le Work Load Score (WLS). Il s'agira d'un ratio basé sur un autre indicateur, le "Week Effort Score" (WES) ainsi que la médiane des WES issue des semaines de travail déjà effectuées.
