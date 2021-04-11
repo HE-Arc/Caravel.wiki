@@ -11,7 +11,7 @@ Les différents canaux de distribution seront :
 ## Déclenchement des notifications 
 La liste exhaustive des actions qui peuvent déclencher une notification
 
-* Si Abonné au sujet 
+* Si abonné au sujet 
   * Ajout d'une tâche 
   * Modification d'une tâche
   * Suppression d'une tâche
