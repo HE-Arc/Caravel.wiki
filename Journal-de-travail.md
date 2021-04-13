@@ -1,3 +1,8 @@
+# 13.04.2021
+* Séance avec MM. Grunenwald et Wohlfahrt
+  * Page about : noter les formules utilisées pour les calcules des métriques sur la charge de travail
+  * Gestion des statistiques : en features ++ --> pouvoir relier les stats d'une classe à une autre (via un paramètre dans le groupe d'une classe)
+
 # 30.03.2021
 * Séance avec MM. Grunenwald et Wohlfahrt
    * Etudier la possiblité de faire une introduction de l'application aux nouveaux utilisateurs
