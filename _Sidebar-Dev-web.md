@@ -10,6 +10,8 @@ TB
 * [Planning](Planning)
 * [Gestion des filtres](Gestion-des-filtres)
 * [Système de réactions](Système-de-réactions)
+* [Système de notifications](Système-de-notifications)
+* [Gestion de la charge de travail](Gestion-de-la-charge-de-travail)
 
 Dev web
 * [Home](Index)
