@@ -1,7 +1,11 @@
+# 18.04.2021
+* Modélisation de la base de donnée
+
 # 13.04.2021
 * Séance avec MM. Grunenwald et Wohlfahrt
   * Page about : noter les formules utilisées pour les calcules des métriques sur la charge de travail
   * Gestion des statistiques : en features ++ --> pouvoir relier les stats d'une classe à une autre (via un paramètre dans le groupe d'une classe)
+* Mail à M. Visinand concernant la gestion des clés primaires composites avec Laravel et Eloquent
 
 # 05.04.2021
 * Création de la page "Gestion de la charge de travail" et première ébauche
