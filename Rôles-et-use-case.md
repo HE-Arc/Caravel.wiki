@@ -1,5 +1,5 @@
 ## Rôles fonctionnels : 
-*   Administrateur (leader)
+*   Administrateur (propriétaire du groupe)
 
 ### Administrateur du groupe
 Permet de gérer les paramètres du groupe (suppression, renommage, etc...) ainsi que de gérer les différents membres du groupes (suppression d'un membre).
