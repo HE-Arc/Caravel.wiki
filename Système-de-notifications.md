@@ -16,6 +16,8 @@ La liste exhaustive des actions qui peuvent déclencher une notification
   * Modification d'une tâche
   * Suppression d'une tâche
   * Ajout d'une question dans une tâche
+* Ajout une question sur un groupe
+* Ajout d'un commentaire si abonné à une question ou si répondu à la question
 * Ajout d'un commentaire sur une question dont on est l'auteur
 * Demande d'ajout au groupe
 
