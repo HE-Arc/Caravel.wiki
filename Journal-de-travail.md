@@ -1,3 +1,10 @@
+# 20.04.2021
+* Séance avec MM. Grunenwald et Wohlfahrt
+  * Revue de la base de donnée
+  * Modification et précisions du système de notification
+* Modification de la base de donnée suite à la séance
+  * Ajout des précisions sur la page wiki
+
 # 18.04.2021
 * Modélisation de la base de donnée
 
