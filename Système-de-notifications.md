@@ -11,15 +11,17 @@ Les différents canaux de distribution seront :
 ## Déclenchement des notifications 
 La liste exhaustive des actions qui peuvent déclencher une notification
 
-* Si abonné au sujet 
-  * Ajout d'une tâche 
-  * Modification d'une tâche
-  * Suppression d'une tâche
-  * Ajout d'une question dans une tâche
-* Ajout une question sur un groupe
-* Ajout d'un commentaire si abonné à une question ou si répondu à la question
-* Ajout d'un commentaire sur une question dont on est l'auteur
+* Ajout d'une tâche
+* Modification d'une tâche
+* Suppression d'une tâche 
+* Ajout d'une question dans une tâche
+* Ajout d'un commentaire si abonné ou si auteur
+  * (par défaut si un utilisateur répond à une question ou s'il est auteur, il devient automatiquement abonné)
 * Demande d'ajout au groupe
+* Accepté dans un groupe
+* Refusé d'un groupe
+
+(De manière sous jacente il faut que l'utilisateur ne se soit pas désabonné de l'élément en question pour recevoir la notification)
 
 Les différentes notifications seront paramétrable depuis le compte de l'utilisateur 
 
