@@ -1,3 +1,6 @@
+# 24-25.04.2021
+* Définition des routes backend avec Swagger
+
 # 20.04.2021
 * Séance avec MM. Grunenwald et Wohlfahrt
   * Revue de la base de donnée
