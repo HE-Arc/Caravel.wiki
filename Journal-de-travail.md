@@ -1,4 +1,4 @@
-# 23.02.2021
+# 27.04.2021
 * Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
  * Discussion autour du design de l'API 
  * Revoir les routes, shrink au possible
