@@ -1,3 +1,7 @@
+# 01.05.2021
+* Rework API Swagger
+* Ajout notion d'"action" dans la base de donnée
+
 # 27.04.2021
 * Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
  * Discussion autour du design de l'API 
