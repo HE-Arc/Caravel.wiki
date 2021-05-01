@@ -12,3 +12,5 @@
 * [Système de notifications](Système-de-notifications)
 * [Gestion de la charge de travail](Gestion-de-la-charge-de-travail)
 * [Modélisation de la base de données](Modélisation-de-la-base-de-données)
+
+Les routes de l'API sont disponibles sur Swagger : https://app.swaggerhub.com/apis-docs/M4n0x/Caravel/1.0.0#/
