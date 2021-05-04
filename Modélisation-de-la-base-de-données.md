@@ -1,6 +1,7 @@
-![image](https://user-images.githubusercontent.com/6802086/116791584-ac39af80-aabb-11eb-89a3-ad32489d0f5f.png)
+![image](https://user-images.githubusercontent.com/6802086/117077472-78b78900-ad38-11eb-8757-68ed71fc9f6e.png)
 
-[Cliquez ici pour agrandir l'image](https://user-images.githubusercontent.com/6802086/116791584-ac39af80-aabb-11eb-89a3-ad32489d0f5f.png)
+
+[Cliquez ici pour agrandir l'image](https://user-images.githubusercontent.com/6802086/117077472-78b78900-ad38-11eb-8757-68ed71fc9f6e.png)
 
 ElementType permet de définir le type d'objet à atteindre :
 * Groupe
