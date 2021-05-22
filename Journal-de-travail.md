@@ -1,3 +1,12 @@
+# 22.05.2021
+* Création des mockups
+  * Group home page
+  * Task display page
+
+# 21.05.2021
+* Formation Figma
+* Demande licence Figma étudiant
+
 # 01.05.2021
 * Rework API Swagger
 * Ajout notion d'"action" dans la base de donnée
