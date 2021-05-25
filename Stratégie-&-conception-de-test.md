@@ -16,7 +16,7 @@ Le but des différents tests est de s'assurer que le code produit est de bonne q
 
 ## Périmètre de tests
 
-* Priorité : test unitaire avec PHPUnit (et Jest côté VueJS)
+* Test unitaire avec PHPUnit (et Jest côté VueJS)
 * Qualité de code avec SonardCloud
 * (Optionnel) Tests d’intégration avec Katalon
 
