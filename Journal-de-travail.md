@@ -1,3 +1,10 @@
+# 25.05.2021
+* Mockup : création des pages Calendrier, timeline et stat
+* Séance avec MM. Grunenwald, M'Poy et Wohlfahrt
+* Ajustement de la DB
+* Tri des issues
+* Ajout page Stratégie de test
+
 # 22.05.2021
 * Création des mockups
   * Group home page
