@@ -10,3 +10,6 @@ TODO
 ### LdapRecord
 Step 
 * Enable ldap in php.ini
+
+#### Pour l'environnement de dev 
+* LDAP de test https://github.com/rroemhild/docker-test-openldap
