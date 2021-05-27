@@ -13,6 +13,7 @@ Step
 
 #### Pour l'environnement de dev 
 * LDAP de test https://github.com/rroemhild/docker-test-openldap
+  * docker run -d --rm -p 10389:10389 -p 10636:10636 rroemhild/test-openldap
 
 Documentation 
 * https://www.twilio.com/blog/build-restful-api-php-laravel-sanctum
