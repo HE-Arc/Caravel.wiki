@@ -6,3 +6,7 @@ TODO
 
 ### LdapRecord vs Adldap2 
 TODO
+
+### LdapRecord
+Step 
+* Enable ldap in php.ini
