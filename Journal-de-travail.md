@@ -1,3 +1,22 @@
+# 27.05.2021
+* Remove socialite login 
+* Create docker openLDAP for local test
+  * Utilisation d'Apache Directory Studio
+* Add LDAP authentitication
+  * Laravel Sanctum
+  * LdapRecord
+  * Sync with database
+
+## Prochaine réunion 
+* Demander les informations de connections pour le ldap
+
+
+# 26.05.2021
+* Création des fichiers de migrations pour la DB 
+  * Ajustement de la DB
+* Création des fichiers de modèle
+* Ajustement du seeder
+
 # 25.05.2021
 * Mockup : création des pages Calendrier, timeline et stat
 * Séance avec MM. Grunenwald, M'Poy et Wohlfahrt
