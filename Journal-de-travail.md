@@ -3,7 +3,7 @@
 * Ajout de Policy pour les autorisations
 * Ajout générique FileUploadService
 * Ajout de classe FormRequest (light controller)
-
+* Prise en compte des commentaires de M. Visinand
 
 # 27.05.2021
 * Remove socialite login 
