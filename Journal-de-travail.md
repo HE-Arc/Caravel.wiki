@@ -1,3 +1,10 @@
+# 28.05.2021 et 31.05.2021
+* Migration des contrôleurs
+* Ajout de Policy pour les autorisations
+* Ajout générique FileService
+* Ajout de classe FormRequest (light controller)
+
+
 # 27.05.2021
 * Remove socialite login 
 * Create docker openLDAP for local test
