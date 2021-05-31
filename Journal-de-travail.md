@@ -5,6 +5,8 @@
 * Ajout de classe FormRequest (light controller)
 * Prise en compte des commentaires de M. Visinand
 * Ajout Localization au niveau du backend (message d'erreur)
+* Migration des routes routes
+* Init du projet frontend (vuejs)
 
 # 27.05.2021
 * Remove socialite login 
