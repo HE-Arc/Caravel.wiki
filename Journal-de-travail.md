@@ -1,7 +1,7 @@
 # 28.05.2021 et 31.05.2021
 * Migration des contrôleurs
 * Ajout de Policy pour les autorisations
-* Ajout générique FileService
+* Ajout générique FileUploadService
 * Ajout de classe FormRequest (light controller)
 
 
