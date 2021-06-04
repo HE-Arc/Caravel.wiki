@@ -1,3 +1,28 @@
+
+# 04.05.2021
+* Page de vue pour la recherche et la demande d'adhésion aux différents groupes
+* Syncro des param dans l'url route
+  * Permet de récupérer une recherche via une url
+  * Travail sur une méthode +/- générique pour qu'elle puisse être utilisée 
+* Fix de bug sur le filtre des groupes du backend (passage par une query custom pour avoir des infos spécifique à la table de pivot)
+* Ajout de pagination
+
+# 03.05.2021
+* Création du composant "header" du site
+* Gestion de la connexion/decconnexion
+* Ajout de la persistance des données dans le localstorage (vuex-persist)
+* Ajout du token sur toutes les requêtes axios
+
+# 02.05.2021
+* Login terminé
+* Ajout du user en plus du token au niveau du backend
+* Problème d'import namespace
+
+# 01.05.2021
+* Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
+* Ajout localisation vuejs
+* Travail sur le login
+
 # 28.05.2021 et 31.05.2021
 * Migration des contrôleurs
 * Ajout de Policy pour les autorisations
