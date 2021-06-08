@@ -1,3 +1,8 @@
+# 07.05.2021
+* Vue création d'un groupe
+* Vue Profile basique
+* Fix picture back end 
+* [Typescript problème de module](https://forum.vuejs.org/t/could-not-find-a-declaration-file-for-third-party-modules-how-to-declare-and-resolve-these-errors/34212/5)
 
 # 04.05.2021
 * Page de vue pour la recherche et la demande d'adhésion aux différents groupes
