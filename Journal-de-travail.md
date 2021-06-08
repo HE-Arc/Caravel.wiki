@@ -1,3 +1,13 @@
+# 08.05.2021
+* Séance avec MM. GrunenWald et Wohlfahrt
+  * Enlever les mdp syncro ldap
+  * Déploiement
+  * User test
+  * Vuex utilisation de vuex module decorator
+* Passage de vuex en class avec vuex module decorator
+* Header group + tabs 
+
+
 # 07.05.2021
 * Vue création d'un groupe
 * Vue Profile basique
