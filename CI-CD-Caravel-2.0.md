@@ -83,7 +83,14 @@ sudo ./svc.sh install
 sudo ./svc.sh start
 ```
 
+### Configuration environnement
+Certaines configuration sont dépendantes de l'environnement (base de données, ldap, etc...) de ce cas un fichier de configuration unique ne peut être défini de même que ces différents fichiers ne devraient pas se trouver sur le git public et donc il est nécessaire de faire une configuration propre à chaque environnement dont lui seul connait la configuration particulière.
 
+#### Méthode par écrasement
+La méthode choisie consiste à écraser ou ajouter les fichiers nécessaires lors du déploiement automatique, pour ce faire le path suivant `/var/www/config/caravel` sera copié en fin de déploiement sur `/var/www/caravel` il suffit donc de poser le fichier nécessaire que l'on veut overwrite dans le dossier en respectant la nomenclature du dossier distant, par exemple pour le fichier auth.php il faut donc déposer le fichier auth.php dans `/var/www/config/caravel/backend/config/` il sera alors automatiquement copié lors du déploiement
+
+#### Dossier d'upload
+Les dossiers d'upload (uploads et storage) doivent être sauvegarder entre chaque déploiement, pour cela les dossiers sont créer a l'extérieur du folder de déploiement et en fin de déploiement un lien symbolique est généré afin de restaurer les liens précédemment perdus.
 
 
 
