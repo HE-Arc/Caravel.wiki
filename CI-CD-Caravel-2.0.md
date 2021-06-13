@@ -66,16 +66,19 @@ Afin de lancer les actions sur notre serveur simplement, un runner github va êt
 
 ```bash
 # Create a folder
-$ mkdir actions-runner && cd actions-runner# Download the latest runner package
-$ curl -o actions-runner-linux-x64-2.278.0.tar.gz -L https://github.com/actions/runner/releases/download/v2.278.0/actions-runner-linux-x64-2.278.0.tar.gz# Extract the installer
-$ tar xzf ./actions-runner-linux-x64-2.278.0.tar.gz
+mkdir actions-runner && cd actions-runner# Download the latest runner package
+curl -o actions-runner-linux-x64-2.278.0.tar.gz -L https://github.com/actions/runner/releases/download/v2.278.0/actions-runner-linux-x64-2.278.0.tar.gz# Extract the installer
+tar xzf ./actions-runner-linux-x64-2.278.0.tar.gz
 ```
 
 #### Installation 
 ```bash
 # Create the runner and start the configuration experience
-$ ./config.sh --url https://github.com/HE-Arc/Caravel --token ABT4VJWJNIXYQ44B4OABZBLAYXFTY# Last step, run it!
-$ ./run.sh
+./config.sh --url https://github.com/HE-Arc/Caravel --token ABT4VJWJNIXYQ44B4OABZBLAYXFTY# Last step, run it!
+# Create a service
+sudo ./svc.sh install
+# start service
+sudo ./svc.sh start
 ```
 
 
