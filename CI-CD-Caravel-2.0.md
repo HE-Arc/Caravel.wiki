@@ -54,14 +54,16 @@ server {
       fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
       include fastcgi_params;
   }
-}```
+}
+```
 
 ## Configuration du runners GitHub
 Afin de lancer les actions sur notre serveur simplement, un runner github va être installé sur le serveur, ainsi des actions pourront directement être lancées depuis les actions github sur notre serveur de déploiement.
 
 ### Procédure 
 
-#### Téléchargement 
+#### Téléchargement
+
 ```bash
 # Create a folder
 $ mkdir actions-runner && cd actions-runner# Download the latest runner package
