@@ -72,7 +72,7 @@ $ tar xzf ./actions-runner-linux-x64-2.278.0.tar.gz
 ```
 
 #### Installation 
-```
+```bash
 # Create the runner and start the configuration experience
 $ ./config.sh --url https://github.com/HE-Arc/Caravel --token ABT4VJWJNIXYQ44B4OABZBLAYXFTY# Last step, run it!
 $ ./run.sh
