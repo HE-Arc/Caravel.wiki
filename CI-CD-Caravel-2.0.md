@@ -1,9 +1,5 @@
-# 
-abstract
-
-## Configuration du serveur
+# Configuration du serveur
 Le déploiement automatique ne va s'occuper que de mettre les données de l'application à jour, elle ne s'occupera pas de la configuration totale du serveur qui nécessite plusieurs composants indépendants (npm, nginx, composer, php, mariadb, etc...). Il faut donc s'atteler à créer une configuration minimale du serveur pour accueillir notre notre backend ainsi que ntore frontend. 
-
 
 ```bash
 #Server database mariadb
@@ -29,50 +25,39 @@ grant all privileges on Caravel.* TO 'Caravel'@'localhost' identified by 'PLACER
 flush privileges;
 ```
 
-### configuration de Nginx 
-Les deux projets seront sur le même serveur, à l'aide de nginx on va simplement rediriger les entrée qui viennent de XXX.XX sur le frontend et les entrées qui arrivent sur api.XXX.XX sur le backend.
+### Configuration de Nginx 
+Dans un premier temps, il avait été choisit de séparer le backend et le frontend via deux sous domaine différent à savoir `http://srvz-ing-tb01.ing.he-arc.ch/` pour la partie frontend et `http://api.srvz-ing-tb01.ing.he-arc.ch/` mais après plusieurs test il semble que cela ne soit pas possible en tout cas en l'état, car le sous domaine api n'est pas redirigé sur notre serveur, il faudrait donc ajouter une entrée DNS supplémentaire. Afin de ne pas perdre trop de temps sur la partie configuration, il a été choisi en définitive de faire passer l'api sur une route spécifique c'est-à-dire `http://srvz-ing-tb01.ing.he-arc.ch/api`. La configuration suivante du nginx reflète ce dernier choix.
 
-frontend
+Nginx configuration
 ```
-# VueJs conf
+# Caravel conf
 
 server {
   listen 80;
-  index index.html;
+  index index.php index.html;
+  root /var/www/caravel/backend/public;
   server_name srvz-ing-tb01.ing.he-arc.ch www.srvz-ing-tb01.ing.he-arc.ch;
 
   location / {
       root /var/www/caravel/frontend/dist;
       try_files $uri /index.html;
   }
-}
-```
 
-backend
-```
-  GNU nano 4.8                            backend.conf
-# backend conf
+  location /api {
+      #rewrite ^/api/(.*)$ /$1 break;
+      try_files $uri $uri/ /index.php?$query_string;
+  }
 
-server {
-    listen 80;
-    root /var/www/caravel/backend/public;
-    index  index.php index.html index.htm;
-    server_name  api.srvz-ing-tb01.ing.he-arc.ch www.api.srvz-ing-tb01.ing.he-arc.ch;
+  location ~ \.php$ {
+      fastcgi_pass unix:/var/run/php/php7.4-fpm.sock;
+      fastcgi_index index.php;
+      fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+      include fastcgi_params;
+  }
+}```
 
-    add_header X-Frame-Options "SAMEORIGIN";
-    add_header X-Content-Type-Options "nosiff";
-
-    location / {
-        try_files $uri $uri/ /index.php?$query_string;
-    }
-
-    location ~ \.php$ {
-        fastcgi_pass unix:/var/run/php/php7.4-fpm.sock;
-        fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
-        include fastcgi_params;
-    }
-}
-```
+## Configuration du runners GitHub
+Afin de lancer les actions sur notre serveur simplement, un runner github va être installé sur le serveur, ainsi des actions pourront directement être lancées depuis les actions github sur notre serveur de déploiement.
 
 
 
