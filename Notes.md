@@ -10,3 +10,8 @@ https://github.com/alexeymezenin/laravel-best-practices#business-logic-should-be
 * https://medium.com/swlh/properly-typed-vuex-stores-427bf4c6a3d1
 * https://blog.sqreen.com/authentication-best-practices-vue/
 * https://www.digitalocean.com/community/tutorials/handling-authentication-in-vue-using-vuex
+
+### Jest 
+pb i18n require context 
+http://blog.ingeniouscontraptions.com/2020/12/10/integrer-vue-i18n-dans-les-tests-jest-dun-projet-vue-js/
+https://github.com/storybookjs/storybook/tree/master/addons/storyshots/storyshots-core#configure-jest-to-work-with-webpacks-requirecontext
