@@ -7,7 +7,6 @@
 * Passage de vuex en class avec vuex module decorator
 * Header group + tabs 
 
-
 # 07.06.2021
 * Vue création d'un groupe
 * Vue Profile basique
@@ -24,7 +23,7 @@
 
 # 03.06.2021
 * Création du composant "header" du site
-* Gestion de la connexion/decconnexion
+* Gestion de la connexion/déconnexion
 * Ajout de la persistance des données dans le localstorage (vuex-persist)
 * Ajout du token sur toutes les requêtes axios
 
