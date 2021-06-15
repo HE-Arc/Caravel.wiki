@@ -1,4 +1,19 @@
-# 13.07.2021 (CI/CD)
+
+
+# 14.06.2021 
+* Travail sur le formulaire des tâches
+* Ajout de notion d'id de tâche relatif au groupe (EDF : équipe de foot -> plusieurs équipe avec un joueur possédant le numéro 1)
+* Fix problème de validation rule au niveau du backend sur le nom des sujets
+* Ajout des fichiers de traductions pour Laravel (validation rules, etc...)
+* Globalement fix des problèmes relatifs aux id utilisées dans les Request Rules
+* Fix des seeders après changement en DB
+* Ajout d'une page pour gérer les sujets
+* Ajout de TinyColor pour gérer la couleur des polices sur les labels (calculs de la luminance pour déterminé si noir ou blanc)
+* Ajout de notion firstname et lastname en DB (avant nous n'avions que le fullname)
+* fix du bug i18n pour les tests unitaires voir [référence1](http://blog.ingeniouscontraptions.com/2020/12/10/integrer-vue-i18n-dans-les-tests-jest-dun-projet-vue-js/) et [référence2](https://github.com/storybookjs/storybook/tree/master/addons/storyshots/storyshots-core)
+
+
+# 13.06.2021 (CI/CD)
 * Déploiement 
   * Configuration du serveur
     * Installation de nginx
@@ -24,7 +39,7 @@
 * Ajout de dépendance sur moment js pour la gestion des types date
 * Ajout d'une Modal-component sujet réutilisable pour l'édition/ajout 
 * Ajout d'un component select (autocomplete) généraliste pour choisir un sujet et ou en créer 
-* Ajout du formulaire pour la création d'un tâche
+* Ajout du formulaire pour la création d'un tâche (WIP)
 * Fix du language dans Vuetify
 * Ajout d'une page home minimale
 * Fix problème de save d'un sujet (mauvaise request dans laravel)
