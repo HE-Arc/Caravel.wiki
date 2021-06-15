@@ -1,4 +1,10 @@
-
+# 15.06.2021
+* Ajout de filtres global pour Vuejs
+* Fix date format dans l'API
+* Ajout de la vue qui affiche une tâche
+* Fix bug lorsqu'on supprime une tâche
+* Suppression des erreurs sur les inputs lorsqu'ils changent
+* Séance avec MM. Grunenwald et Wohlfahrt
 
 # 14.06.2021 
 * Travail sur le formulaire des tâches
@@ -8,7 +14,7 @@
 * Globalement fix des problèmes relatifs aux id utilisées dans les Request Rules
 * Fix des seeders après changement en DB
 * Ajout d'une page pour gérer les sujets
-* Ajout de TinyColor pour gérer la couleur des polices sur les labels (calculs de la luminance pour déterminé si noir ou blanc)
+* Ajout de TinyColor pour gérer la couleur des polices sur les labels (calcul de la luminance pour déterminer si noir ou blanc)
 * Ajout de notion firstname et lastname en DB (avant nous n'avions que le fullname)
 * fix du bug i18n pour les tests unitaires voir [référence1](http://blog.ingeniouscontraptions.com/2020/12/10/integrer-vue-i18n-dans-les-tests-jest-dun-projet-vue-js/) et [référence2](https://github.com/storybookjs/storybook/tree/master/addons/storyshots/storyshots-core)
 
@@ -69,7 +75,7 @@
 * Fix des uploads dans la partie backend (mauvaise utilisation du storage)
 
 # 08.06.2021
-* Séance avec MM. GrunenWald et Wohlfahrt
+* Séance avec MM. Grunenwald et Wohlfahrt
   * Enlever les mdp syncro ldap
   * Déploiement
   * User test
@@ -103,7 +109,7 @@
 * Problème d'import namespace
 
 # 01.06.2021
-* Séance avec MM. GrunenWald, M'Poy et Wohlfahrt
+* Séance avec MM. Grunenwald, M'Poy et Wohlfahrt
 * Ajout localisation vuejs
 * Travail sur le login
 
