@@ -1,3 +1,25 @@
+# 13.07.2021 (CI/CD)
+* Déploiement 
+  * Configuration du serveur
+    * Installation de nginx
+    * Installation de php, composer, npm, mariadb-server
+    * Installation du runners github (en tant que service)
+    * Configuration de la DB
+    * Configuration de Nginx
+    * voir la [page de déploiement](../CI-CD-Caravel-2.0) pour plus de détails
+  * Configuration des github actions
+    * Reprise des yaml existants pour les test sur MySQL et SQLite avec Laravel
+    * Création d'un yaml pour le build/run de VueJS
+    * Création d'un yaml pour le déploiement sur le serveur
+      * Gestion de la configuration de l'environnement
+      * Gestion des uploads
+  
+# 12.06.2021
+* Ajout de l'éditeur markdown
+* Tests sur la possibilité d'hack le markdown (documentation très pauvre mais le module est très utilisé https://github.com/hinesboy/mavonEditor 5k stars)
+  * Ajout de bouton custom
+  * hack sur le drag & drop
+
 # 11.06.2021
 * Ajout de dépendance sur moment js pour la gestion des types date
 * Ajout d'une Modal-component sujet réutilisable pour l'édition/ajout 
@@ -5,6 +27,10 @@
 * Ajout du formulaire pour la création d'un tâche
 * Fix du language dans Vuetify
 * Ajout d'une page home minimale
+* Fix problème de save d'un sujet (mauvaise request dans laravel)
+* Ajout de couleur en hex sur les sujets 
+* Ajout des tâches lors de la récupération d'un groupe
+
 
 # 10.06.2021
 * Refactor des modules créées 
