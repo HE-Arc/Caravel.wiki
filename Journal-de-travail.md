@@ -7,7 +7,7 @@
 * Ajout d'une page home minimale
 
 # 10.06.2021
-* Refactor des modules créée$
+* Refactor des modules créées 
 * Laravel : Ajout de policies pour la promotion d'un membre
 * Suppression des tables pivots des données reçu par l'API (inutile)
 * Ajout de messages spécifiques (language) pour l'API (api.php)
