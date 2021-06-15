@@ -5,7 +5,7 @@
 * Fix bug lorsqu'on supprime une tâche
 * Suppression des erreurs sur les inputs lorsqu'ils changent
 * Séance avec MM. Grunenwald et Wohlfahrt
-  * Evaluer la temps sur les modifications nécessaires pour le markdown
+  * Evaluer le temps sur les modifications nécessaires pour le markdown
   * Gérer les fichiers sur le long terme
 
 # 14.06.2021 
