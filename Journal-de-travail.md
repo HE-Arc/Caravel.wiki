@@ -1,3 +1,32 @@
+# 11.06.2021
+* Ajout de dépendance sur moment js pour la gestion des types date
+* Ajout d'une Modal-component sujet réutilisable pour l'édition/ajout 
+* Ajout d'un component select (autocomplete) généraliste pour choisir un sujet et ou en créer 
+* Ajout du formulaire pour la création d'un tâche
+* Fix du language dans Vuetify
+* Ajout d'une page home minimale
+
+# 10.06.2021
+* Refactor des modules créée$
+* Laravel : Ajout de policies pour la promotion d'un membre
+* Suppression des tables pivots des données reçu par l'API (inutile)
+* Ajout de messages spécifiques (language) pour l'API (api.php)
+* Fix Membres des groupes -> requête custom pour récupérer le status des membres par rapport au groupe 
+* Fix problème nommage des groupes
+* Fix validation des formulaires du groupe (pas possible de changer le leader)
+* Ajout des pages
+ * Membre du groupe
+ * Paramètres du groupe
+ * Requête ajout membre
+* Fix problème de droit sur la promotion d'un membre en leader
+
+# 09.06.2021 
+* Création de modules de gestion des objects
+  * Un module par type (TaskModule, SubjectModule, etc...). Ces modules permettent la gestion centralisée des CRUDS (contact avec l'API) sur ces derniers.
+    * Une tentative a été faite pour généraliser le processus à tout type de données avec du templating (typescript), l'essaie se présente dans (src/store/modules/abstract/datas.ts) du l'incompatibilité de vuejs et de vuex (à traververs typescript via vuex-class), ce n'est pas possible (les Mutations ne sont pas accessibles aux enfants que ce soit en protected ou public)
+* Factorisation du component Avatar + upload, réutilisation dans les settings du group et du profile
+* Fix des uploads dans la partie backend (mauvaise utilisation du storage)
+
 # 08.06.2021
 * Séance avec MM. GrunenWald et Wohlfahrt
   * Enlever les mdp syncro ldap
