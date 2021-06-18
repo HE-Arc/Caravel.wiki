@@ -1,3 +1,10 @@
+# 18.06.2021
+* Ajout d'une SearchEngine en backend inspiré de https://m.dotdev.co/writing-advanced-eloquent-search-query-filters-de8b6c2598db
+
+# 17.06.2021
+
+# 16.06.2021
+
 # 15.06.2021
 * Ajout de filtres global pour Vuejs
 * Fix date format dans l'API
