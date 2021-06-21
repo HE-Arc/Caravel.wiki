@@ -3,10 +3,9 @@ TODO
 
 
 # 19.06.2021 (Samedi)
-* Ajout de la recherche front-end
+* Création de la vue de recherche front-end
   * refactoring des components input (SelectMember, SelectState, SelectSubject, SelectType) (pour réutilisation)
 * Refactorisation des initials (création d'un filtre pour simplification et standardisation)
-* 
 
 # 18.06.2021
 * Ajout d'un SearchEngine en backend inspiré de https://m.dotdev.co/writing-advanced-eloquent-search-query-filters-de8b6c2598db
