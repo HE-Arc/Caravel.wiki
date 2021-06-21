@@ -1,11 +1,27 @@
+# 21.06.2021
+TODO
+
+
+# 19.06.2021 (Samedi)
+* Ajout de la recherche front-end
+  * refactoring des components input (SelectMember, SelectState, SelectSubject, SelectType) (pour réutilisation)
+* Refactorisation des initials (création d'un filtre pour simplification et standardisation)
+* 
+
 # 18.06.2021
 * Ajout d'un SearchEngine en backend inspiré de https://m.dotdev.co/writing-advanced-eloquent-search-query-filters-de8b6c2598db
+  * Création d'une interface pour les filtres
+  * Création des filtres Subject, Author généraliste 
+  * Création de filtre spécifique pour les tasks (Text, Type, isOpen, isPrivate)
+  * Généralisation du search -> peut être utilisé avec n'importe quelle query
 
 # 17.06.2021
-TODO
+* Ajout de la vue mois/semaine/jour (v-calendar)
+* Fix du start date (rules)
 
 # 16.06.2021
-TODO
+* Test LDAP (problème de connexion, tentative de débogage voir échange issue #238)
+* Fix bug de déploiement (gestion des permissions, écrasement de la configuration)
 
 # 15.06.2021
 * Ajout de filtres global pour Vuejs
@@ -30,7 +46,7 @@ TODO
 * fix du bug i18n pour les tests unitaires voir [référence1](http://blog.ingeniouscontraptions.com/2020/12/10/integrer-vue-i18n-dans-les-tests-jest-dun-projet-vue-js/) et [référence2](https://github.com/storybookjs/storybook/tree/master/addons/storyshots/storyshots-core)
 
 
-# 13.06.2021 (CI/CD)
+# 13.06.2021 (CI/CD) (Dimanche)
 * Déploiement 
   * Configuration du serveur
     * Installation de nginx
@@ -46,7 +62,7 @@ TODO
       * Gestion de la configuration de l'environnement
       * Gestion des uploads
   
-# 12.06.2021
+# 12.06.2021 (Samedi)
 * Ajout de l'éditeur markdown
 * Tests sur la possibilité d'hack le markdown (documentation très pauvre mais le module est très utilisé https://github.com/hinesboy/mavonEditor 5k stars)
   * Ajout de bouton custom
