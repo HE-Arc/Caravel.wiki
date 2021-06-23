@@ -1,3 +1,8 @@
+# 22.06.2021
+TODO
+* Séance
+  * Pourquoi les membres ne sont pas en private dans les modules vuex : car sinon l'annotation MutationAction émet une erreur.
+
 # 21.06.2021
 TODO
 
