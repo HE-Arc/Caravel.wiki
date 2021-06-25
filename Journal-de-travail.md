@@ -1,3 +1,10 @@
+# 24.06.2021
+* Configuration du serveur pour l'utilisation de SSL
+  * Ajout certificat (let's encrypt)
+  * Changement route nginx
+  * ajout cacert.pem pour firebase
+  * Configuration paramètres spécifiques vuejs et laravel
+
 # 22.06.2021
 TODO
 * Séance
