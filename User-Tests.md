@@ -15,4 +15,6 @@ Scénario de test à effectuer auprès des utilisateurs
 * Suppression d'un sujet
 * Suppression d'une question
 * Suppression d'un commentaire
-* Test Markdown, insertion d'image, fichiers.
+* Test Markdown, insertion d'image, fichiers
+* Vue Calendrier
+* Modifier sa photo de profile
