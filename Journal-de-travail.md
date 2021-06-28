@@ -1,17 +1,45 @@
-# 24.06.2021
+# 28.06.2021
+* Ajout du lien entre les réactions back-front
+* Ajout du fallback pour l'auth
+* Ajout des CRUD backend pour les questions et les commentaires
+
+# 27.06.2021 (Dimanche)
+* Reactions CRUD backend 
+* Fix affichage des notifications
+* Reactions visuel frontend 
+
+# 25.06.2021
+* Ajout des accès sans co-optage pour les profs
+* Refactor des routes backend pour mettre les notifs comme lues afin de gérer plusieurs notifs en même temps
 * Configuration du serveur pour l'utilisation de SSL
   * Ajout certificat (let's encrypt)
   * Changement route nginx
   * ajout cacert.pem pour firebase
   * Configuration paramètres spécifiques vuejs et laravel
+* Ajout support PWA
+
+
+# 23-24.06.2021
+* Ajout au niveau du backend de route pour enregistrer les tokens FCM
+* Ajout de routes pour récupérer les notifications
+* Ajout de routes pour marqué les notifications comme lues
+* Enrôlement des tokens au niveau du front end
+  * Ajout des configurations spécifique pour FireBase 
+
 
 # 22.06.2021
-TODO
 * Séance
   * Pourquoi les membres ne sont pas en private dans les modules vuex : car sinon l'annotation MutationAction émet une erreur.
+* Modification du lien en :to pour accepter le clique mollette
+* Fix problème lors de la suppression d'une tâche
+* Fix update search
+* Ajout barre  spécifique pour le header (quick search)
 
 # 21.06.2021
-TODO
+* Ajout du check des OUs paramétrables qui définissent les professeurs 
+* Configuration des paramètres pour le serveur
+* Fix problème de déploiement (problème de droits)
+* Fix problème de CSRF sur le serveur
 
 
 # 19.06.2021 (Samedi)
