@@ -33,8 +33,8 @@
 
 # 29.06.2021
 * Séance avec MM. Grunenwald et Wohlfahrt
- * ordre antéchronologique
- * fil de réponse 
+  * ordre antéchronologique
+  * fils de réponses
 * Travail sur le frontend question/réponse
 
 # 28.06.2021
