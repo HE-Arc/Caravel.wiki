@@ -1,3 +1,42 @@
+# 05.07.2021
+* Ajout de l'historique sur les tâches (front et back)
+* Fix case sensitive sur le searchEngine
+* Fix Reactivity sur les tâches (utilisation de Vue.set(...)
+* Fix comptage des réactions
+* Début de travail sur le markdown (wip)
+
+# 04.07.2021 (Dimanche)
+* Ajout d'icônes pour le pwa
+
+# 03.07.2021 (Samedi)
+* Ajout d'une modal de confirmation réutilisable pour les suppressions
+* Refactor de la rechercher de groupe pour utiliser le SearchEngine
+* Ajout indicateur groupe privé 
+* Fix notification system
+
+# 02.07.2021 
+* Ajout du chargement des pages (progressbar dans le top)
+* Ajout home page basique
+* Ajout meta data dans les groupes
+* Ajout de protection sur les routes (redirect to login)
+  * ajout de redirection sur la page précédante (redirect dans l'url)
+
+# 01.07.2021
+* Ajout de l'option "Terminer pour moi" back et front
+* Ajout des observers pour les questions et commentaires
+
+# 30.06.2021
+* Adaptation des fils de réponses
+* Fix des réactions (problème de concurence)
+* Fix problème de composant récursif sur la prod
+* Fix des notifications
+
+# 29.06.2021
+* Séance avec MM. Grunenwald et Wohlfahrt
+ * ordre antéchronologique
+ * fil de réponse 
+* Travail sur le frontend question/réponse
+
 # 28.06.2021
 * Ajout du lien entre les réactions back-front
 * Ajout du fallback pour l'auth
