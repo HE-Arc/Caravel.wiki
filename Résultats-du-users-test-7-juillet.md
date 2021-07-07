@@ -18,7 +18,7 @@ Il y a eu au total 6 personnes interrogées dans le cadre de ce user test, les r
 - D'ailleurs vous décidez que le groupe "INF DLM-B 2019" est beaucoup mieux que le groupe que vous avez créé, comme ce dernier n'est plus utile et qu'il n'y a que vous, vous décidez alors de supprimer le groupe.
 - Finalement vous avez décidé de changer de classe, vous préférez donc quitter le groupe "INF DLM-B 2019".
 
-## Retours 
+## Retours (UX/UI) 
 ### Personne 1 
 Test réalisé de manière informel
 
