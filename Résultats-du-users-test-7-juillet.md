@@ -15,8 +15,8 @@ Il y a eu au total 6 personnes interrogées dans le cadre de ce user test, les r
 - En revenant sur votre question que vous avez posée "Comment résoudre l'exo 1a" vous apercevez que quelqu'un a répondu à votre question, la réponse vous convient, vous décidez que cette réponse est suffisante et passé l'état de la question en résolu.
 - Grâce à l'aide fournie par vos camarade sur la tâche "Faire l'exercice 1" d'infographie, vous avez réussi l'exercice, vous décidez de marquer cette exercice comme terminé pour vous.
 - Vous réalisez que la tâche que vous avez ajoutée "lire tout le lire de WebGL" était une erreur vous décidez de supprimer cette tâche.
-- D'ailleurs vous décidez que le groupe "INF DLM b 2019" est beaucoup mieux que le groupe que vous avez créé, comme ce dernier n'est plus utile et qu'il n'y a que vous, vous décidez alors de supprimer le groupe.
-- Finalement vous avez décidé de changer de classe, vous préférez donc quitter le groupe "INF DLM-b 2019" afin de ne plus recevoir les notifications
+- D'ailleurs vous décidez que le groupe "INF DLM-B 2019" est beaucoup mieux que le groupe que vous avez créé, comme ce dernier n'est plus utile et qu'il n'y a que vous, vous décidez alors de supprimer le groupe.
+- Finalement vous avez décidé de changer de classe, vous préférez donc quitter le groupe "INF DLM-B 2019" afin de ne plus recevoir les notifications
 
 ## Retours 
 ### Personne 1 
