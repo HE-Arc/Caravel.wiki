@@ -60,7 +60,7 @@ Pas de souci particulier à signaler
 * Manque d'information sur l'état de la requête en cours (pas d'information de chargement, ce qui est perturbant lorsqu'une requête prend du temps)
 
 ## Bugs remontés
-* La description est optionnelle, elle ne devrait pas l'être.
+* La description est optionnelle, elle ne devrait pas l'être
 * Vérifier que le groupe est en softdelete
 * La page 404 devrait faire un replace et non un push
   * Actuellement ne permet pas le retour sur la page précédente
