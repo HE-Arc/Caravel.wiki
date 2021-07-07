@@ -51,20 +51,23 @@ Test réalisé de manière informel
 * La modal de confirmation ne se déclenche pas sur la touche "Enter"
 
 ### Personne 6 
-RAS
+Pas de souci particulier à signaler
 
 ### Globalement
 * Les utilisateurs n'ont pas remarqué la possibilité de cliquer sur le nom du groupe pour changer de groupe
+* Ils ont souvent ajouté une image sur le groupe alors que celle-ci n'est pas nécessaire
+* Ils ont essayé de créer les sujets directement depuis les paramètres du groupe et non directement depuis la tâche 
+* Manque d'information sur l'état de la requête en cours (pas d'information de chargement, ce qui est perturbant lorsqu'une requête prend du temps)
 
 ## Bugs remontés
-* La description est optionnelle
+* La description est optionnelle, elle ne devrait pas l'être.
 * Vérifier que le groupe est en softdelete
 * La page 404 devrait faire un replace et non un push
   * Actuellement ne permet pas le retour sur la page précédente
 * Lorsqu'il y a une erreur dans le groupe (titre trop court) le stepper ne s'affiche pas en rouge, il est alors difficile de voir qu'il y a une erreur
 * Les notifications en prennent trop de temps à s'envoyer, le traitement de la requête prend alors du temps 
 * Les uploads d'avatar (user ou group) ne marchent pas correctement
-* Un groupe privé ne peut pas être créée
+* Un groupe privé ne peut pas être créé
 * Le liens dans le helper du markdown fait rafraichir la page ce qui cause une perte des données sur la page courante (formulaire)
 * Lorsque les tâches sont filtrées et que l'on clique sur une tâche, le retour sur la liste des tâches réinitialise le filtre cependant les tâches sont toujours filtrées 
 * Problème de connexion, lorsqu'on souhaite se connecter il arrive parfois qu'on soit rediriger en boucle sur la page de login alors que la connexion semble s'être effectuée sans souci.
