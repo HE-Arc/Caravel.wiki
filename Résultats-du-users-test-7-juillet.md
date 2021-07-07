@@ -2,7 +2,7 @@ Les résultats font suite à l'issue #197 : https://github.com/HE-Arc/Caravel/is
 
 Il y a eu au total 6 personnes interrogées dans le cadre de ce user test, les résultats des différents retours données par les utilisateurs sont décrits dans le paragraphe qui suit, il s'agit essentiellement de données brutes.
 
-## Scénario utilisé
+## Scénario
 
 - Connectez-vous sur Caravel
 - Vous êtes dans la classe "INF DLM-B 2021" et vous souhaiteriez créer un espace pour votre classe sur Caravel
