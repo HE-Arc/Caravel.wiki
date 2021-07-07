@@ -1,6 +1,6 @@
 Les résultats font suite à l'issue #197 : https://github.com/HE-Arc/Caravel/issues/197
 
-Il y a eu au total 6 personnes interrogées dans le cadre de ce user test, les résultats des différents retours données par les utilisateurs sont décrits dans le paragraphe qui suit, il s'agit essentiellement de données brutes.
+Il y a eu au total 6 personnes interrogées dans le cadre de ce user test, les résultats des différents retours par les utilisateurs sont décrits dans le paragraphe qui suit, il s'agit essentiellement de données brutes.
 
 ## Scénario
 
