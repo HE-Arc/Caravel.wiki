@@ -71,5 +71,5 @@ Pas de souci particulier à signaler
 * Le liens dans le helper du markdown fait rafraichir la page ce qui cause une perte des données sur la page courante (formulaire)
 * Lorsque les tâches sont filtrées et que l'on clique sur une tâche, le retour sur la liste des tâches réinitialise le filtre cependant les tâches sont toujours filtrées 
 * Problème de connexion, lorsqu'on souhaite se connecter il arrive parfois qu'on soit rediriger en boucle sur la page de login alors que la connexion semble s'être effectuée sans souci.
-* Il est possible de faire de l'injection XSS à travers la preview du plugin markdown 
+* Il est possible de faire de l'injection XSS à travers la preview du plugin markdown editor (n'apparait pas dans le cadre de l'affichage)
 
