@@ -1,3 +1,9 @@
+# 07.07.2021
+* User test à St-Imier
+
+# 06.07.2021
+TODO
+
 # 05.07.2021
 * Ajout de l'historique sur les tâches (front et back)
 * Fix case sensitive sur le searchEngine
