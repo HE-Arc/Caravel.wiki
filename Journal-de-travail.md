@@ -1,8 +1,28 @@
+# 12.07.08
+* Done calulating WES on frontend
+* Add visual representation of WES in Calendar view
+* Add WES' graph on stat tab
+
+# 09.07.2021
+* Add visual representation (Gantt - GSTC)
+* Working on calculating work load in the frontend to have real time data
+
+# 08.07.2021
+* Calculation of workload
+* Added cron on backend to calculate every week
+
 # 07.07.2021
-* User test à St-Imier
+* User tests à St-Imier
 
 # 06.07.2021
-TODO
+* Séance avec MM. Grunenwald et Wohlfahrt
+* Done markdown upload
+  * Add ctrl-c / ctrl-v support
+  * Fix max size file
+  * Add error field
+* Add loading page
+* Manage 404 errors
+* Switch auth system to cookie based
 
 # 05.07.2021
 * Ajout de l'historique sur les tâches (front et back)
