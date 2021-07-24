@@ -1,4 +1,9 @@
-# 18.07.2021
+# 19-25.07.2021
+* Documentation rapport
+* Mise en place d'un discord pour les utilisateurs de Caravel
+
+
+# 18.07.2021 (Dimanche)
 * Ajout de référence dans la page about
 * Fix miss spell
 
