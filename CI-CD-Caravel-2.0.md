@@ -25,17 +25,16 @@ flush privileges;
 ```
 
 ### Configuration de Nginx 
-Dans un premier temps, il avait été choisit de séparer le backend et le frontend via deux sous domaine différent à savoir `http://srvz-ing-tb01.ing.he-arc.ch/` pour la partie frontend et `http://api.srvz-ing-tb01.ing.he-arc.ch/` mais après plusieurs test il semble que cela ne soit pas possible en tout cas en l'état, car le sous domaine api n'est pas redirigé sur notre serveur, il faudrait donc ajouter une entrée DNS supplémentaire. Afin de ne pas perdre trop de temps sur la partie configuration, il a été choisi en définitive de faire passer l'api sur une route spécifique c'est-à-dire `http://srvz-ing-tb01.ing.he-arc.ch/api`. La configuration suivante du nginx reflète ce dernier choix.
+Dans un premier temps, il avait été choisit de séparer le backend et le frontend via deux sous domaine différent à savoir `http://caravel.ing.he-arc.ch/` pour la partie frontend et `http://api.srvz-ing-tb01.ing.he-arc.ch/` mais après plusieurs test il semble que cela ne soit pas possible en tout cas en l'état, car le sous domaine api n'est pas redirigé sur notre serveur, il faudrait donc ajouter une entrée DNS supplémentaire. Afin de ne pas perdre trop de temps sur la partie configuration, il a été choisi en définitive de faire passer l'api sur une route spécifique c'est-à-dire `http://caravel.ing.he-arc.ch/api`. La configuration suivante du Nginx reflète ce dernier choix.
 
 Nginx configuration
 ```
 # Caravel conf
-
 server {
-  listen 80;
   index index.php index.html;
   root /var/www/caravel/backend/public;
-  server_name srvz-ing-tb01.ing.he-arc.ch www.srvz-ing-tb01.ing.he-arc.ch;
+  server_name caravel.ing.he-arc.ch;
+  client_max_body_size 210M;
 
   location / {
       root /var/www/caravel/frontend/dist;
@@ -43,8 +42,11 @@ server {
   }
 
   location /api {
-      #rewrite ^/api/(.*)$ /$1 break;
       try_files $uri $uri/ /index.php?$query_string;
+  }
+
+  location ^~ /uploads/ {
+      root /var/www/caravel/backend/public/;
   }
 
   location ~ \.php$ {
@@ -53,8 +55,26 @@ server {
       fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
       include fastcgi_params;
   }
+
+    listen 443 ssl http2; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/caravel.ing.he-arc.ch/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/caravel.ing.he-arc.ch/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+}
+
+server {
+    if ($host = caravel.ing.he-arc.ch) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+  listen 80;
+  server_name caravel.ing.he-arc.ch;
+    return 404; # managed by Certbot
 }
 ```
+#### La gestion de l'https est faite de manière automatique grâce à [CertBot](https://certbot.eff.org/) qui utilise Let's Encrypt.
 
 ## Configuration du runners GitHub
 Afin de lancer les actions sur notre serveur simplement, un runner github va être installé sur le serveur, ainsi des actions pourront directement être lancées depuis les actions github sur notre serveur de déploiement.
