@@ -1,4 +1,56 @@
-# 12.07.08
+# 18.07.2021
+* Ajout de référence dans la page about
+* Fix miss spell
+
+# 17.07.2021 (Samedi)
+* Fixes 
+  * Bug impossible de setter une réponse dans une question
+  * Chargement du plugin mavonEditor local et non plus global
+* Passage de Laravel en mode production
+* Ajout d'une about page
+* Les questions et réactions seront caché si la tâche est privée 
+
+# 16.07.2021
+* Ajout footer
+* Nettoyage et organisation des dossiers
+* Fix demande de permissions pour les notifications
+* Fix placeholder dans le login
+
+# 15.07.2021
+* Fixes
+  * Nombre de question dans les tasklists (ils n'apparaissent plus)
+  * Lors de changement de groupe, les tasks n'étaient pas à jour)
+  * Case sensitive routes
+  * Search filter
+  * Affichage de la création d'un sujet même s'il n'y pas de texte dans l'input sujet
+* Refactor du subject modal pour utiliser les promesses
+* Ajout confirmation suppression d'un sujet
+* Ajout d'un hint pour le bouton privé
+* Modification de la licence de GSTC après mise à jour du domaine
+* Ajout de la recherche de groupe dans le header
+* Cleaning
+* Modification couleur btn réaction 
+
+# 14.07.2021
+* Fix de l'upload de l'avatar du à la nouvelle authentification (XSRF token)
+* Nettoyage des restes de Blade issue de la première version de Caravel
+* Ajout de traduction pour certains champs spécifiques
+* Optimisation pour le chargement PWA (lighthouse)
+* Fix page de chargement bloquée
+
+# 13.07.2021
+* Séance avec MM. Grunenwald et Wohlfahrt
+  * Discussion sur les statisques
+    * Enlever les grilles des graphes
+    * Ajout d'un lien entre la sparkline et les stats
+    * Ajout d'un tooltip sur la sparkline
+    * Les tooltip sur les graphies ne devraient tenir compte que de l'axe des x avec un certain delta
+* Fixes 
+  * Group en softdelete
+  * 404 replace à la place du push
+  * Correction fail XSS sur le markdown
+
+# 12.07.2021
 * Done calulating WES on frontend
 * Add visual representation of WES in Calendar view
 * Add WES' graph on stat tab
