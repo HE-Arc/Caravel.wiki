@@ -13,5 +13,6 @@
 * [Gestion de la charge de travail](Gestion-de-la-charge-de-travail)
 * [Modélisation de la base de données](Modélisation-de-la-base-de-données)
 * [Mockup](https://www.figma.com/proto/WHGPKvp8GgmoqsaOP7mFlz/Caravel-mockup?page-id=0%3A1&node-id=5%3A73&viewport=686%2C-65%2C0.2884855270385742&scaling=min-zoom)
+* [Configuration CI/CD](CI-CD-Caravel-2.0)
 
 Les routes de l'API sont disponibles sur Swagger : https://app.swaggerhub.com/apis-docs/M4n0x/Caravel/1.0.0#/
