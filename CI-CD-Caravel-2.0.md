@@ -25,7 +25,7 @@ flush privileges;
 ```
 
 ### Configuration de Nginx 
-Dans un premier temps, il avait été choisit de séparer le backend et le frontend via deux sous domaine différent à savoir `http://caravel.ing.he-arc.ch/` pour la partie frontend et `http://api.caravel.ing.he-arc.ch/` mais après plusieurs test il semble que cela ne soit pas possible en tout cas en l'état, car le sous domaine api n'est pas redirigé sur notre serveur, il faudrait donc ajouter une entrée DNS supplémentaire. Afin de ne pas perdre trop de temps sur la partie configuration, il a été choisi en définitive de faire passer l'api sur une route spécifique c'est-à-dire `http://caravel.ing.he-arc.ch/api`. La configuration suivante du Nginx reflète ce dernier choix.
+Dans un premier temps, il avait été choisit de séparer le backend et le frontend via deux sous domaine différent à savoir `caravel.ing.he-arc.ch/` pour la partie frontend et `api.caravel.ing.he-arc.ch/` mais après plusieurs test il semble que cela ne soit pas possible en tout cas en l'état, car le sous domaine api n'est pas redirigé sur notre serveur, il faudrait donc ajouter une entrée DNS supplémentaire. Afin de ne pas perdre trop de temps sur la partie configuration, il a été choisi en définitive de faire passer l'api sur une route spécifique c'est-à-dire `caravel.ing.he-arc.ch/api`. La configuration suivante du Nginx reflète ce dernier choix.
 
 Nginx configuration
 ```
