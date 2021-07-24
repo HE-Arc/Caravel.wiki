@@ -8,7 +8,6 @@ sudo apt install mariadb-server
 # NPM pour VueJs
 sudo apt install npm 
 
-
 # PHP et de ses dépendances
 sudo apt install php7.4 libapache2-mod-php7.4 php7.4-curl php-pear php7.4-gd php7.4-dev php7.4-zip php7.4-mbstring php7.4-mysql php7.4-xml curl php7.4-ldap -y
 
