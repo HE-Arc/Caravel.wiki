@@ -1,6 +1,6 @@
-![image](https://user-images.githubusercontent.com/6802086/117077549-9e449280-ad38-11eb-9a7e-5beaba01432c.png)
+![DB-caravel-update2](https://user-images.githubusercontent.com/6802086/127501897-8cdd216e-7f7c-47c6-ab86-45f563635d7a.jpg)
 
-[Cliquez ici pour agrandir l'image](https://user-images.githubusercontent.com/6802086/117077549-9e449280-ad38-11eb-9a7e-5beaba01432c.png)
+[Cliquez ici pour agrandir l'image](https://user-images.githubusercontent.com/6802086/127501897-8cdd216e-7f7c-47c6-ab86-45f563635d7a.jpg)
 
 ElementType permet de définir le type d'objet à atteindre :
 * Groupe
