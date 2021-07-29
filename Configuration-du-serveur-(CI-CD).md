@@ -111,5 +111,32 @@ La méthode choisie consiste à écraser ou ajouter les fichiers nécessaires lo
 #### Dossier d'upload
 Les dossiers d'upload (uploads et storage) doivent être sauvegardés entre chaque déploiement, pour cela les dossiers sont créés à l'extérieur du dossier de déploiement et en fin de déploiement un lien symbolique est généré afin de restaurer les liens précédemment perdus.
 
+Les dossiers d'upload sont présents dans le dossier `/var/www/shared/`.
+
+## LDAP 
+Pour la connexion LDAP, un certifical ssl est nécessaire, ce certificat est lié à la He-Arc, il n'est donc pas intégré de base sur les machines. Pour l'installation il faut suivre la procédure suivante.
+
+openssl s_client -connect ldap.he-arc.ch:636
+
+### Installation du certificat 
+
+1. Télécharger la clé public root CA He-Arc
+`wget http://repolinux.he-arc.ch/CA/rootHEARC.crt -P /usr/local/share/ca-certificates/`
+2. Exécuter la configuration de certificat et cocher rootHEARC.crt dans la liste
+`update-ca-certificates`
+3. On peut vérifier que tout a fonctionné si il y a un lien symbolique dans /etc/ssl/certs/rootHEARC.pem vers /usr/local/share/ca-certificates/rootHEARC.crt
+4. Ajouter dans /etc/ldap/ldap.conf
+`TLS_CACERT /etc/ssl/certs/ca-certificates.crt`
+
+### Vérification de la connexion
+Avant de tester la connexion LDAP avec notre application, il faut être sur que la connexion LDAP soit correcte, pour cela on peut lancer la commande 
+`openssl s_client -connect ldap.he-arc.ch:636`. Si tout s'est bien passé, vous trouverez dans le retour de la commande le message "Verification: OK".
+
+On peut ensuite effectuer une recherche dans le LDAP pour voir si tout fonctionne avec la commande `ldapsearch -H ldaps://ldap.he-arc.ch -x -W -D "YOURACCOUNT@he-arc.ch" -b "OU=ING,OU=HE-ARC,DC=intra,DC=eiaj,DC=ch" "(mail=xxx@he-arc.ch)". Ici le YOURACCOUNT est le compte de service qui vous a été communiqué par le service IT et le xxx@he-arc.ch est le critère de recherche, remplacez le xxx par votre mail. Vous devriez voir apparaitre les informations liés au compte xxx@he-arc.ch en retour de le commande.
+
+
+
+
+
 
 
