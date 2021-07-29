@@ -1,7 +1,13 @@
+# 26-30.07.2021
+* Ajout de commentaires dans le code
+* Nettoyage du code produit
+* Rapport
+* Adaptation des nouvelles routes Swagger
+
 # 19-25.07.2021
 * Documentation rapport
 * Mise en place d'un discord pour les utilisateurs de Caravel
-
+* Poster A3
 
 # 18.07.2021 (Dimanche)
 * Ajout de référence dans la page about
